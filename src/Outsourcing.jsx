@@ -1,5 +1,6 @@
 
-import React, { useState } from "react";
+import React, { useState, useRef } from "react";
+
 import {
   ArrowRight,
   ArrowUpRight,
@@ -24,12 +25,21 @@ import {
   Network,
   X,
   Plus,
+  Server,
+  Database,
+  Smartphone,
+  CheckCheck,
+  MessageCircle,
+  BarChart3,
+  Phone,
+  GitBranch,
+  ChevronRight,
 } from "lucide-react";
 
 import PageHero from "./components/PageHero";
 import "./Outsourcing.css";
 
-/* EXISTING ENGAGEMENT MODELS */
+/* ENGAGEMENT MODELS */
 
 const models = [
   {
@@ -78,7 +88,7 @@ const models = [
   },
 ];
 
-/* EXISTING PROCESS STEPS */
+/* PROCESS STEPS */
 
 const steps = [
   {
@@ -103,7 +113,7 @@ const steps = [
   },
 ];
 
-/* EXISTING PRINCIPLES */
+/* PRINCIPLES */
 
 const principles = [
   {
@@ -123,7 +133,7 @@ const principles = [
   },
 ];
 
-/* NEW: WHY SOFTWARE OUTSOURCING ACCORDION */
+/* WHY SOFTWARE OUTSOURCING */
 
 const outsourcingBenefits = [
   {
@@ -158,6 +168,237 @@ const outsourcingBenefits = [
   },
 ];
 
+/* =========================================
+   FAQ CONTENT
+========================================= */
+
+const faqs = [
+  {
+    question: "What custom software development services do you offer?",
+    answer:
+      "We can discuss web and mobile application development, custom business applications, enterprise software, cloud-based applications and related technology requirements."
+  },
+  {
+    question: "What programming languages and technologies do you support?",
+    answer:
+      "Our technology landscape includes frontend, backend, mobile, database, cloud and AI technologies. The appropriate stack depends on your project scope and technical requirements."
+  },
+  {
+    question: "How much do software development services cost?",
+    answer:
+      "Costs depend on project scope, complexity, required skills, timeline and engagement model. Share your requirements so we can discuss the work in context."
+  },
+  {
+    question: "Do you offer support after launch?",
+    answer:
+      "Ongoing support and maintenance requirements can be discussed as part of the project scope, including application updates, improvements and technical support."
+  },
+  {
+    question: "Can you help with application modernization?",
+    answer:
+      "We can discuss existing systems, technical challenges and modernization goals to explore suitable application, platform or infrastructure improvements."
+  },
+  {
+    question: "Why should we work with Deploy Optiq IQ?",
+    answer:
+      "We focus on understanding your business requirements and aligning them with relevant people and technology capabilities. We value clear communication and a collaborative approach."
+  },
+  {
+    question: "What types of AI solutions can you build?",
+    answer:
+      "We can discuss AI and machine learning applications, generative AI, intelligent automation and AI-assisted workflows based on your business goals and data requirements."
+  }
+];
+
+const faqStructuredData = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": faqs.map((faq) => ({
+    "@type": "Question",
+    "name": faq.question,
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": faq.answer,
+    },
+  })),
+};
+
+/* TECHNOLOGY CATEGORIES */
+
+
+const technologyCategories = [
+  {
+    title: "FRONTEND",
+    technologies: [
+      { name: "JavaScript", logo: "javascript" },
+      { name: "React", logo: "react" },
+      { name: "Vue", logo: "vuedotjs" },
+      { name: "Angular", logo: "angular" },
+      { name: "TypeScript", logo: "typescript" },
+      { name: "Next.js", logo: "nextdotjs" },
+    ],
+  },
+  {
+    title: "BACKEND",
+    technologies: [
+      { name: "Node.js", logo: "nodedotjs" },
+      { name: "Java", logo: "java" },
+      { name: ".NET", logo: "dotnet" },
+      { name: "Go", logo: "go" },
+      { name: "PHP", logo: "php" },
+      { name: "Ruby", logo: "ruby" },
+      { name: "Django", logo: "django" },
+      { name: "Laravel", logo: "laravel" },
+      { name: "GraphQL", logo: "graphql" },
+      { name: "API", logo: "api" },
+    ],
+  },
+  {
+    title: "AI & DATA",
+    technologies: [
+      { name: "AI", logo: "artificial-intelligence" },
+      { name: "Generative AI", logo: "googlegemini" },
+      { name: "Machine Learning", logo: "python" },
+      { name: "Deep Learning", logo: "python" },
+      { name: "Data Science", logo: "python" },
+      { name: "Big Data", logo: "apachekafka" },
+      { name: "Python", logo: "python" },
+      { name: "SQL", logo: "mysql" },
+    ],
+  },
+  {
+    title: "CLOUD & DEVOPS",
+    technologies: [
+      { name: "DevOps", logo: "docker" },
+      { name: "AWS", logo: "amazonaws" },
+      { name: "Azure", logo: "microsoftazure" },
+      { name: "Google Cloud", logo: "googlecloud" },
+      { name: "Docker", logo: "docker" },
+      { name: "Kubernetes", logo: "kubernetes" },
+      { name: "CI/CD", logo: "githubactions" },
+    ],
+  },
+  {
+    title: "MOBILE",
+    technologies: [
+      { name: "iOS", logo: "apple" },
+      { name: "Android", logo: "android" },
+      { name: "React Native", logo: "react" },
+      { name: "Flutter", logo: "flutter" },
+      { name: "Swift", logo: "swift" },
+      { name: "Kotlin", logo: "kotlin" },
+    ],
+  },
+  {
+    title: "DATABASES",
+    technologies: [
+      { name: "MongoDB", logo: "mongodb" },
+      { name: "MySQL", logo: "mysql" },
+      { name: "PostgreSQL", logo: "postgresql" },
+      { name: "Redis", logo: "redis" },
+      { name: "Oracle", logo: "oracle" },
+    ],
+  },
+  {
+    title: "CRM & ERP",
+    technologies: [
+      { name: "Salesforce", logo: "salesforce" },
+      { name: "HubSpot", logo: "hubspot" },
+      { name: "SAP", logo: "sap" },
+      { name: "ServiceNow", logo: "servicenow" },
+    ],
+  },
+];
+
+const processItems = [
+  {
+    title: "Business Alignment",
+    icon: Network,
+    paragraphs: [
+      "We don't just take requirements and execute. With a decade of experience behind them, our teams bring deep technical expertise and critical thinking to every engagement.",
+      "Count on us to challenge assumptions and align our work to your actual KPIs. So the work centers on real business outcomes, not completed tickets."
+    ]
+  },
+  {
+    title: "Senior Cross-Functional Teams",
+    icon: Users,
+    paragraphs: [
+      "Get access to experienced developers, designers, architects, and QA specialists working together as one coordinated team.",
+      "Our cross-functional teams bring the right expertise to every stage of development, helping your project move forward with confidence."
+    ]
+  },
+  {
+    title: "Real-Time Collaboration",
+    icon: MessageCircle,
+    paragraphs: [
+      "Stay connected with your development team through clear communication, regular updates, and collaborative workflows.",
+      "We prioritize transparency and quick feedback so decisions are made faster and everyone stays aligned with project goals."
+    ]
+  },
+  {
+    title: "Enterprise-Grade Security",
+    icon: ShieldCheck,
+    paragraphs: [
+      "Protect your business with security-conscious development practices, controlled access, and careful handling of project information.",
+      "We consider security throughout the development lifecycle to help reduce risks and support reliable software delivery."
+    ]
+  },
+  {
+    title: "Project Rescue and Recovery",
+    icon: BarChart3,
+    paragraphs: [
+      "Have a delayed project or a product that is not performing as expected? Our engineers can assess the situation and identify the next steps.",
+      "We help teams address technical bottlenecks, improve delivery processes, and bring projects back on track."
+    ]
+  }
+];
+
+const teamImages = [
+  {
+    src: "/images/team-01.png",
+    alt: "Software development professional at Deploy Optiq IQ"
+  },
+  {
+    src: "/images/team-02.png",
+    alt: "Technology professional in a modern office"
+  },
+  {
+    src: "/images/team-03.png",
+    alt: "Software engineering team professional"
+  },
+  {
+    src: "/images/team-04.png",
+    alt: "IT professional representing Deploy Optiq IQ"
+  },
+  {
+    src: "/images/team-05.png",
+    alt: "Software developer corporate portrait"
+  },
+  {
+    src: "/images/team-06.png",
+    alt: "Technology specialist corporate portrait"
+  },
+  {
+    src: "/images/team-07.png",
+    alt: "Professional software engineer"
+  },
+  {
+    src: "/images/team-08.png",
+    alt: "IT staffing and technology professional"
+  },
+  {
+    src: "/images/team-09.png",
+    alt: "Software development professional portrait"
+  },
+  {
+    src: "/images/team-10.png",
+    alt: "Technology team professional portrait"
+  }
+];
+
+
+
+
 /* SECTION HEADING COMPONENT */
 
 function SectionHeading({
@@ -180,13 +421,25 @@ function SectionHeading({
 
 export default function Outsourcing() {
   const [activeBenefit, setActiveBenefit] = useState(0);
+  const [activeCase, setActiveCase] = useState(0);
+  const [activeProcess, setActiveProcess] = useState(0);
+  const [openFaq, setOpenFaq] = useState(-1);
+
+  const techTrackRef = useRef(null);
+
+  const scrollTechnologies = (direction) => {
+    if (techTrackRef.current) {
+      techTrackRef.current.scrollBy({
+        left: direction * 280,
+        behavior: "smooth",
+      });
+    }
+  };
 
   return (
     <main className="outsourcing-page">
 
-      {/* =================================================
-          1. EXISTING OUTSOURCING HERO
-      ================================================= */}
+      {/* 1. OUTSOURCING HERO */}
 
       <PageHero
         tag="SOFTWARE DEVELOPMENT OUTSOURCING"
@@ -201,15 +454,10 @@ export default function Outsourcing() {
         proof="The right people. The right technology. The right direction."
       />
 
-
-      {/* =================================================
-          2. WHY SOFTWARE OUTSOURCING
-      ================================================= */}
+      {/* 2. WHY SOFTWARE OUTSOURCING */}
 
       <section className="out-why-section">
         <div className="out-why-container">
-
-          {/* LEFT CONTENT */}
 
           <div className="out-why-copy">
             <span className="out-why-eyebrow">
@@ -232,22 +480,16 @@ export default function Outsourcing() {
             </p>
           </div>
 
-          {/* RIGHT ACCORDION */}
-
           <div className="out-why-accordion">
-
             {outsourcingBenefits.map((item, index) => {
               const Icon = item.icon;
               const isActive = activeBenefit === index;
 
               return (
                 <article
-                  className={`out-why-item ${
-                    isActive ? "active" : ""
-                  }`}
+                  className={`out-why-item ${isActive ? "active" : ""}`}
                   key={item.title}
                 >
-
                   <button
                     type="button"
                     className="out-why-trigger"
@@ -256,12 +498,7 @@ export default function Outsourcing() {
                     }
                     aria-expanded={isActive}
                   >
-
-                    <Icon
-                      className="out-why-icon"
-                      size={25}
-                    />
-
+                    <Icon className="out-why-icon" size={25} />
                     <span>{item.title}</span>
 
                     {isActive ? (
@@ -269,7 +506,6 @@ export default function Outsourcing() {
                     ) : (
                       <Plus className="out-why-toggle" size={21} />
                     )}
-
                   </button>
 
                   {isActive && (
@@ -277,28 +513,20 @@ export default function Outsourcing() {
                       <p>{item.description}</p>
                     </div>
                   )}
-
                 </article>
               );
             })}
-
           </div>
+
         </div>
       </section>
 
-
-      {/* =================================================
-          3. HOW WE WORK
-      ================================================= */}
+      {/* 3. HOW WE WORK */}
 
       <section className="out-how-section">
-
         <div className="out-how-container">
 
-          {/* TOP HEADING */}
-
           <div className="out-how-heading">
-
             <div className="out-how-title">
               <span className="out-how-eyebrow">
                 HOW WE WORK
@@ -317,20 +545,12 @@ export default function Outsourcing() {
               bench to ship it yourself. We run the full build,
               from scoping through post-launch support.
             </p>
-
           </div>
-
-
-          {/* MAIN OUTSOURCING PANEL */}
 
           <div className="out-how-panel">
 
-            {/* LEFT PANEL CONTENT */}
-
             <div className="out-how-panel-content">
-
               <div className="out-how-panel-title">
-
                 <div className="out-dot-grid out-dot-grid-orange">
                   {Array.from({ length: 12 }).map((_, index) => (
                     <span key={index} />
@@ -338,14 +558,9 @@ export default function Outsourcing() {
                 </div>
 
                 <h3>End-to-End Outsourcing</h3>
-
               </div>
 
-
-              {/* THREE FEATURES */}
-
               <div className="out-how-features">
-
                 <div className="out-how-feature">
                   <h4>Full-Stack Team</h4>
                   <p>
@@ -372,43 +587,27 @@ export default function Outsourcing() {
                     reviews along the way.
                   </p>
                 </div>
-
               </div>
 
-
-              {/* CTA */}
-
-              <a
-                href="/contact"
-                className="out-how-button"
-              >
+              <a href="/contact" className="out-how-button">
                 Get Started with Outsourcing
                 <ArrowRight size={23} />
               </a>
-
             </div>
-
-
-            {/* RIGHT TEAM IMAGE */}
 
             <div className="out-how-image">
               <img
-                src="/images/outsourcing-team.png"
+                src="/images/outsourcing/outsourcing-team.jpg"
                 alt="Software development outsourcing team"
                 loading="lazy"
               />
             </div>
 
           </div>
-
         </div>
-
       </section>
 
-
-      {/* =================================================
-          4. ALSO AVAILABLE
-      ================================================= */}
+      {/* 4. ALSO AVAILABLE */}
 
       <section className="out-also-section">
         <div className="out-also-container">
@@ -419,15 +618,8 @@ export default function Outsourcing() {
 
           <div className="out-also-grid">
 
-            {/* DEDICATED TEAMS */}
-
-            <a
-              href="/services"
-              className="out-also-card"
-            >
-
+            <a href="/services" className="out-also-card">
               <div className="out-also-card-heading">
-
                 <div className="out-dot-grid out-dot-grid-dedicated">
                   {Array.from({ length: 12 }).map((_, index) => (
                     <span key={index} />
@@ -435,9 +627,7 @@ export default function Outsourcing() {
                 </div>
 
                 <h3>Dedicated Teams</h3>
-
                 <ArrowRight size={23} />
-
               </div>
 
               <p>
@@ -447,19 +637,10 @@ export default function Outsourcing() {
                 day-to-day execution while a dedicated tech PM
                 coordinates priorities and tasks with your leaders.
               </p>
-
             </a>
 
-
-            {/* STAFF AUGMENTATION */}
-
-            <a
-              href="/services"
-              className="out-also-card"
-            >
-
+            <a href="/services" className="out-also-card">
               <div className="out-also-card-heading">
-
                 <div className="out-dot-grid out-dot-grid-staff">
                   {Array.from({ length: 12 }).map((_, index) => (
                     <span key={index} />
@@ -467,9 +648,7 @@ export default function Outsourcing() {
                 </div>
 
                 <h3>Staff Augmentation</h3>
-
                 <ArrowRight size={23} />
-
               </div>
 
               <p>
@@ -479,274 +658,791 @@ export default function Outsourcing() {
                 engineers from day one. You retain full management
                 control while filling critical gaps fast.
               </p>
+            </a>
 
+          </div>
+        </div>
+      </section>
+
+      {/* 5. SOFTWARE DEVELOPMENT CASE STUDIES */}
+
+      <section className="out-projects-section">
+        <div className="out-projects-container">
+
+          <div className="out-projects-heading">
+            <div>
+              <span className="out-projects-label">
+                SOFTWARE DEVELOPMENT CASE STUDIES
+              </span>
+
+              <h2>
+                18+ projects delivered.
+                <br />
+                Building solutions that move businesses forward<span>.</span>
+              </h2>
+            </div>
+
+            <p>
+              We bring together technology, engineering expertise
+              and dedicated teams to turn business ideas into
+              reliable software solutions.
+            </p>
+          </div>
+
+          <div className="out-case-carousel">
+            <div
+              className="out-case-track"
+              style={{
+                transform: activeCase === 1
+                  ? "translateX(calc(-25% - 5px))"
+                  : "translateX(0)",
+              }}
+            >
+
+              <article className="out-case-card">
+                <div className="out-case-logo">Deploy Optiq IQ</div>
+                <p>
+                  Building <mark>scalable software solutions</mark>
+                  that help businesses improve operations and
+                  accelerate digital growth.
+                </p>
+                <span className="out-case-link">
+                  Read Case Study <ArrowRight size={17} />
+                </span>
+                <span className="out-case-arrow">↗</span>
+              </article>
+
+              <article className="out-case-card">
+                <div className="out-case-logo">Digital Platforms</div>
+                <p>
+                  Creating modern digital platforms with
+                  <mark> seamless user experiences</mark> and
+                  reliable performance.
+                </p>
+                <span className="out-case-link">
+                  Read Case Study <ArrowRight size={17} />
+                </span>
+                <span className="out-case-arrow">↗</span>
+              </article>
+
+              <article className="out-case-card">
+                <div className="out-case-logo">Enterprise Solutions</div>
+                <p>
+                  Developing business applications to
+                  <mark> streamline workflows</mark> and
+                  support everyday operations.
+                </p>
+                <span className="out-case-link">
+                  Read Case Study <ArrowRight size={17} />
+                </span>
+                <span className="out-case-arrow">↗</span>
+              </article>
+
+              <article className="out-case-card">
+                <div className="out-case-logo">Cloud & Technology</div>
+                <p>
+                  Delivering modern cloud solutions for
+                  <mark> flexible and scalable infrastructure</mark>
+                  and connected systems.
+                </p>
+                <span className="out-case-link">
+                  Read Case Study <ArrowRight size={17} />
+                </span>
+                <span className="out-case-arrow">↗</span>
+              </article>
+
+              <article className="out-case-card">
+                <div className="out-case-logo">Custom Software</div>
+                <p>
+                  Turning business requirements into
+                  <mark> purpose-built software</mark> designed
+                  around real user needs.
+                </p>
+                <span className="out-case-link">
+                  Read Case Study <ArrowRight size={17} />
+                </span>
+                <span className="out-case-arrow">↗</span>
+              </article>
+
+            </div>
+          </div>
+
+          <div className="out-case-navigation">
+            <button
+              type="button"
+              aria-label="Previous case studies"
+              disabled={activeCase === 0}
+              onClick={() =>
+                setActiveCase((current) => Math.max(0, current - 1))
+              }
+            >
+              ‹
+            </button>
+
+            <button
+              type="button"
+              aria-label="Next case studies"
+              disabled={activeCase === 1}
+              onClick={() =>
+                setActiveCase((current) => Math.min(1, current + 1))
+              }
+            >
+              ›
+            </button>
+          </div>
+
+        </div>
+      </section>
+
+      {/* 6. CUSTOM SOFTWARE SOLUTIONS */}
+
+      <section className="out-solutions-section">
+        <div className="out-solutions-container">
+
+          <div className="out-solutions-heading">
+            <div>
+              <span className="out-solutions-eyebrow">
+                CUSTOM SOFTWARE SOLUTIONS
+              </span>
+
+              <h2>
+                Outsource any software project.
+                <br />
+                At any stage. From start to finish<span>.</span>
+              </h2>
+            </div>
+
+            <p>
+              Our capabilities span the full spectrum of software development
+              outsourcing. Call us in for everything from new builds and product
+              scaling to stalled projects that need rescuing.
+            </p>
+          </div>
+
+          <div className="out-solutions-grid">
+
+            <a href="/services" className="out-solution-card">
+              <div className="out-solution-title">
+                <span className="out-solution-icon orange">
+                  <Code2 size={29} />
+                </span>
+                <h3>Custom App Development</h3>
+              </div>
+              <p>
+                Turn requirements into a production-ready product. We build web
+                apps, internal tools, customer-facing platforms, and enterprise
+                systems from the ground up.
+              </p>
+              <ArrowRight className="out-solution-arrow" size={20} />
+            </a>
+
+            <a href="/services" className="out-solution-card">
+              <div className="out-solution-title">
+                <span className="out-solution-icon navy">
+                  <Sparkles size={29} />
+                </span>
+                <h3>AI &amp; Data Science</h3>
+              </div>
+              <p>
+                Bring AI and predictive intelligence into your product. We build
+                machine learning models, data pipelines, predictive analytics,
+                AI features, and AI-native solutions.
+              </p>
+              <ArrowRight className="out-solution-arrow" size={20} />
+            </a>
+
+            <a href="/services" className="out-solution-card">
+              <div className="out-solution-title">
+                <span className="out-solution-icon dark">
+                  <Server size={29} />
+                </span>
+                <h3>Infrastructure &amp; DevOps</h3>
+              </div>
+              <p>
+                Release faster and with more confidence. We develop CI/CD
+                pipelines, containerize your stack, automate infrastructure,
+                and engineer reliability into every deployment.
+              </p>
+              <ArrowRight className="out-solution-arrow" size={20} />
+            </a>
+
+            <a href="/services" className="out-solution-card">
+              <div className="out-solution-title">
+                <span className="out-solution-icon yellow">
+                  <Database size={29} />
+                </span>
+                <h3>Cloud Development</h3>
+              </div>
+              <p>
+                Scale without infrastructure constraints. We design cloud-native
+                architectures, migrate on-premise systems, and deploy across AWS,
+                Azure, and GCP.
+              </p>
+              <ArrowRight className="out-solution-arrow" size={20} />
+            </a>
+
+            <a href="/services" className="out-solution-card">
+              <div className="out-solution-title">
+                <span className="out-solution-icon blue">
+                  <Smartphone size={29} />
+                </span>
+                <h3>Mobile App Development</h3>
+              </div>
+              <p>
+                Reach your users wherever they are. We build native and
+                cross-platform mobile applications for iOS and Android,
+                from prototype through production.
+              </p>
+              <ArrowRight className="out-solution-arrow" size={20} />
+            </a>
+
+            <a href="/services" className="out-solution-card">
+              <div className="out-solution-title">
+                <span className="out-solution-icon green">
+                  <CheckCheck size={29} />
+                </span>
+                <h3>Quality Assurance &amp; Testing</h3>
+              </div>
+              <p>
+                Validate software across every dimension. We conduct functional,
+                performance, security, and regression testing using both manual
+                and automated approaches.
+              </p>
+              <ArrowRight className="out-solution-arrow" size={20} />
             </a>
 
           </div>
 
-        </div>
-      </section>
-
-
-      {/* =================================================
-          EXISTING INTRO
-      ================================================= */}
-
-      <section className="out-intro out-container">
-
-        <div className="out-intro-mark">
-          <Users size={29} />
-        </div>
-
-        <div className="out-intro-copy">
-          <span className="out-eyebrow">
-            A MORE FLEXIBLE WAY TO DELIVER
-          </span>
-
-          <h2>
-            Bring the right expertise closer to <em>the work.</em>
-          </h2>
-
-          <p>
-            Growing a product or delivering a complex project
-            can call for skills and capacity beyond your current
-            team. Outsourcing can help you access the support
-            you need while keeping business goals, communication,
-            and delivery priorities connected.
-          </p>
-
-          <a className="out-text-link" href="/contact">
-            Talk through your requirements
-            <ArrowRight size={17} />
-          </a>
-        </div>
-
-        <div className="out-intro-side">
-
-          <div className="out-side-top">
-            <span className="out-pulse" />
-            COLLABORATION MODEL
-          </div>
-
-          <div className="out-flow-node">
-            <span>01</span>
-            <div>
-              <b>Your business goals</b>
-              <small>Priorities & outcomes</small>
-            </div>
-            <CheckCircle2 size={18} />
-          </div>
-
-          <div className="out-flow-connector" />
-
-          <div className="out-flow-node active">
-            <span>02</span>
-            <div>
-              <b>Extended expertise</b>
-              <small>People & capabilities</small>
-            </div>
-            <Users size={18} />
-          </div>
-
-          <div className="out-flow-connector" />
-
-          <div className="out-flow-node">
-            <span>03</span>
-            <div>
-              <b>Shared delivery</b>
-              <small>Aligned execution</small>
-            </div>
-            <Rocket size={18} />
+          <div className="out-solutions-footer">
+            <a href="/services">
+              All Solutions <ArrowRight size={18} />
+            </a>
           </div>
 
         </div>
       </section>
 
+      {/* 7. COMPREHENSIVE TECH COVERAGE */}
 
-      {/* EXISTING ENGAGEMENT MODELS */}
+      
+{/* 7. COMPREHENSIVE TECH COVERAGE */}
 
-      <section className="out-models out-soft-section">
+<section className="out-tech-section">
+  <div className="out-tech-container">
 
-        <div className="out-container">
+    <div className="out-tech-heading">
+      <div>
+        <span className="out-tech-eyebrow">
+          COMPREHENSIVE TECH COVERAGE
+        </span>
 
-          <SectionHeading
-            eyebrow="WAYS TO WORK TOGETHER"
-            title="Choose a model that fits"
-            accent="your goals."
-            text="Different projects need different kinds of support. Explore a collaboration model that fits your scope, team, and delivery priorities."
-            centered
-          />
+        <h2>
+          Your stack is our stack:
+          <br />
+          <u>100+ technologies</u> covered<span>.</span>
+        </h2>
+      </div>
 
-          <div className="out-model-grid">
+      <p>
+        From frontend to infrastructure, we assemble specialized
+        teams with engineers experienced in the technologies
+        specific to your project.
+      </p>
+    </div>
 
-            {models.map(({ number, icon: Icon, title, text, points }) => (
-              <article className="out-model-card" key={number}>
+    <div className="out-tech-track" ref={techTrackRef}>
+      {technologyCategories.map((category) => (
+        <div className="out-tech-category" key={category.title}>
+          <h4>{category.title}</h4>
 
-                <div className="out-model-top">
-                  <span className="out-model-icon">
-                    <Icon size={23} />
-                  </span>
-                  <span className="out-model-number">
-                    {number}
-                  </span>
-                </div>
-
-                <h3>{title}</h3>
-                <p>{text}</p>
-
-                <ul>
-                  {points.map((point) => (
-                    <li key={point}>
-                      <CheckCircle2 size={15} />
-                      {point}
-                    </li>
-                  ))}
-                </ul>
-
-                <a href="/contact">
-                  Discuss this model
-                  <ArrowUpRight size={17} />
-                </a>
-
-              </article>
-            ))}
-
-          </div>
-        </div>
-      </section>
-
-
-      {/* EXISTING WORKING APPROACH */}
-
-      <section className="out-process out-container">
-
-        <div className="out-process-head">
-
-          <SectionHeading
-            eyebrow="HOW WE COLLABORATE"
-            title="A clear process."
-            accent="A connected team."
-            text="A thoughtful start helps everyone understand the work, responsibilities, and what progress should look like."
-          />
-
-          <div className="out-process-note">
-            <Sparkles size={19} />
-            <span>
-              Built around your workflow, not a one-size-fits-all template.
-            </span>
-          </div>
-
-        </div>
-
-        <div className="out-step-grid">
-
-          {steps.map(({ icon: Icon, title, text }, index) => (
-            <article className="out-step" key={title}>
-
-              <div className="out-step-line">
-                <span>{String(index + 1).padStart(2, "0")}</span>
-                <i />
-              </div>
-
-              <div className="out-step-icon">
-                <Icon size={22} />
-              </div>
-
-              <h3>{title}</h3>
-              <p>{text}</p>
-
-            </article>
-          ))}
-
-        </div>
-      </section>
-
-
-      {/* EXISTING PRINCIPLES */}
-
-      <section className="out-principles">
-
-        <div className="out-container out-principles-layout">
-
-          <div className="out-principles-copy">
-            <span className="out-eyebrow">
-              WHAT GOOD PARTNERSHIP LOOKS LIKE
-            </span>
-
-            <h2>
-              More than extra hands.
-              <em> A team that works with you.</em>
-            </h2>
-
-            <p>
-              Successful outsourcing depends on more than adding
-              resources. It takes shared context, clear ownership,
-              and a working relationship that supports the outcome.
-            </p>
-          </div>
-
-          <div className="out-principle-list">
-
-            {principles.map(({ icon: Icon, title, text }, index) => (
-              <article className="out-principle" key={title}>
-
-                <span className="out-principle-icon">
-                  <Icon size={21} />
-                </span>
-
-                <div>
-                  <small>0{index + 1}</small>
-                  <h3>{title}</h3>
-                  <p>{text}</p>
-                </div>
-
-                <ArrowUpRight
-                  size={18}
-                  className="out-principle-arrow"
+          <div className="out-tech-list">
+            {category.technologies.map((technology) => (
+              <div className="out-tech-item" key={technology.name}>
+                <img
+                  src={`/images/technologies/${technology.logo}.svg`}
+                  alt={`${technology.name} logo`}
+                  loading="lazy"
+                  onError={(event) => {
+                    event.currentTarget.style.display = "none";
+                  }}
                 />
+                <span>{technology.name}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+
+    <div className="out-tech-bottom">
+      <a href="/technologies" className="out-tech-all">
+        All Technologies <ArrowRight size={17} />
+      </a>
+
+      <div className="out-tech-controls">
+        <button
+          type="button"
+          aria-label="Previous technologies"
+          onClick={() => scrollTechnologies(-1)}
+        >
+          ‹
+        </button>
+
+        <button
+          type="button"
+          aria-label="Next technologies"
+          onClick={() => scrollTechnologies(1)}
+        >
+          ›
+        </button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+{/* AI-ASSISTED SOFTWARE DEVELOPMENT */}
+
+<section className="out-ai-section">
+  <div className="out-ai-container">
+
+    <div className="out-ai-content">
+      <span className="out-ai-eyebrow">
+        AI-ASSISTED SOFTWARE DEVELOPMENT
+      </span>
+
+      <h2>
+        Work with AI-augmented developers.
+      </h2>
+
+      <p>
+        Our software development teams use modern AI coding tools
+        to ship faster than ever while producing cleaner,
+        more consistent code.
+      </p>
+    </div>
+
+    <div className="out-ai-visual">
+      <img
+        src="/images/ai-developer-tools.png"
+        alt="AI-assisted software development tools"
+        loading="lazy"
+      />
+    </div>
+
+  </div>
+</section>
+
+    
+{/* NEARSHORE COMPARISON SECTION */}
+
+<section className="out-compare-section">
+  <div className="out-compare-container">
+
+    <div className="out-compare-heading">
+      <div>
+        <span className="out-compare-eyebrow">
+          NEARSHORE VS. OTHER OUTSOURCING OPTIONS
+        </span>
+
+        <h2>
+          Cost-effective engineering.
+          <br />
+          Strong quality standards<span>.</span>
+        </h2>
+      </div>
+
+      <p>
+        The real value of a software outsourcing decision comes from
+        the combination of price, communication quality, talent depth,
+        and time zone alignment. Our nearshore model consistently
+        delivers the strongest mix for US companies.
+      </p>
+    </div>
+
+    <div className="out-compare-table">
+
+      {/* LEFT LABELS */}
+
+      <div className="out-compare-labels">
+        <div className="out-compare-label-space"></div>
+
+        <div>Time Zone Alignment</div>
+        <div>Collaboration Speed</div>
+        <div>Talent Seniority</div>
+        <div>Vetted Experience</div>
+        <div>Communication Skills</div>
+        <div>Cultural Fit</div>
+        <div>Cost</div>
+      </div>
+
+      {/* NEARSHORE COLUMN */}
+
+      <div className="out-compare-column out-compare-featured">
+
+        <div className="out-compare-column-heading">
+          <span>NEARSHORING WITH</span>
+          <h3 className="out-compare-brand">
+  <img
+    src="/deploy-optiq-logo.jpeg"
+    alt="Deploy Optiq IQ logo"
+  />
+  <span>Deploy Optiq IQ</span>
+</h3>
+        </div>
+
+        <div className="out-compare-value">Full overlap with U.S.</div>
+        <div className="out-compare-value">Real-time collaboration</div>
+        <div className="out-compare-value">Senior-level expertise</div>
+        <div className="out-compare-value">Carefully vetted talent</div>
+        <div className="out-compare-value">Strong English proficiency</div>
+        <div className="out-compare-value">Strong alignment with US</div>
+        <div className="out-compare-value">Cost-effective engineering</div>
+
+        <a href="/contact" className="out-compare-cta">
+          Build My Team Now
+        </a>
+
+      </div>
+
+      {/* OFFSHORE COLUMN */}
+
+      <div className="out-compare-column">
+
+        <div className="out-compare-column-heading">
+          <h3>Typical Offshore<br />Vendor</h3>
+        </div>
+
+        <div className="out-compare-value">10–12 hours apart</div>
+        <div className="out-compare-value">Overnight handoffs</div>
+        <div className="out-compare-value">Junior-heavy</div>
+        <div className="out-compare-value">Varies</div>
+        <div className="out-compare-value">Frequent barriers</div>
+        <div className="out-compare-value">Variable alignment</div>
+        <div className="out-compare-value">Rates may vary</div>
+
+      </div>
+
+      {/* ONSHORE COLUMN */}
+
+      <div className="out-compare-column">
+
+        <div className="out-compare-column-heading">
+          <h3>Onshore<br />in US</h3>
+        </div>
+
+        <div className="out-compare-value">Full overlap with US</div>
+        <div className="out-compare-value">Real-time collaboration</div>
+        <div className="out-compare-value">Senior-level</div>
+        <div className="out-compare-value">Varies</div>
+        <div className="out-compare-value">Native English</div>
+        <div className="out-compare-value">High alignment with US</div>
+        <div className="out-compare-value">Higher cost</div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+{/* SOFTWARE DEVELOPMENT PROCESS */}
+
+<section className="out-process-section">
+  <div className="out-process-container">
+
+    {/* SECTION HEADING */}
+
+    <div className="out-process-heading">
+      <div>
+        <span className="out-process-eyebrow">
+          OUR SOFTWARE DEVELOPMENT PROCESS
+        </span>
+
+        <h2>
+          Maximize confidence.
+          <br />
+          Minimize risk.
+        </h2>
+      </div>
+
+      <p>
+        We've eliminated the failure points that make end-to-end
+        outsourcing feel risky. So you can hand off projects
+        without creating a development black box.
+      </p>
+    </div>
+
+    {/* PROCESS CONTENT */}
+
+    <div className="out-process-content">
+
+      {/* LEFT TABS */}
+
+      <div className="out-process-tabs">
+        {processItems.map((item, index) => {
+          const Icon = item.icon;
+
+          return (
+            <button
+              type="button"
+              key={item.title}
+              className={`out-process-tab ${
+                activeProcess === index ? "active" : ""
+              }`}
+              onClick={() => setActiveProcess(index)}
+              aria-pressed={activeProcess === index}
+            >
+              <span className="out-process-icon">
+                <Icon size={23} strokeWidth={1.8} />
+              </span>
+
+              <span>{item.title}</span>
+            </button>
+          );
+        })}
+      </div>
+
+      {/* RIGHT CONTENT CARD */}
+
+      <div className="out-process-description">
+        {processItems[activeProcess].paragraphs.map((paragraph, index) => (
+          <p key={index}>{paragraph}</p>
+        ))}
+      </div>
+
+    </div>
+  </div>
+</section>
+
+{/* KICK OFF PROJECTS SECTION */}
+<section className="out-kickoff-section">
+  <div className="out-kickoff-container">
+
+    {/* LEFT CONTENT */}
+    <div className="out-kickoff-left">
+      <h2>
+        Kick off projects in 2-4
+        <br />
+        weeks.
+      </h2>
+
+      <div className="out-kickoff-steps">
+
+        <div className="out-kickoff-step">
+          <div className="out-kickoff-icon">
+            <Phone size={27} />
+          </div>
+          <div className="out-kickoff-step-content">
+            <h3>Discuss solutions and decide team structure.</h3>
+            <p>
+              Tell us about your business, challenges, and project needs.
+            </p>
+          </div>
+        </div>
+
+        <div className="out-kickoff-step">
+          <div className="out-kickoff-icon">
+            <GitBranch size={27} />
+          </div>
+          <div className="out-kickoff-step-content">
+            <h3>Onboard your team and get to work.</h3>
+            <p>
+              We’ll align the project specifications, then select and onboard the right team.
+            </p>
+          </div>
+        </div>
+
+        <div className="out-kickoff-step">
+          <div className="out-kickoff-icon">
+            <TrendingUp size={27} />
+          </div>
+          <div className="out-kickoff-step-content">
+            <h3>We track performance on an ongoing basis.</h3>
+            <p>
+              We make sure our engineers meet your quantity and quality of work standards at all times.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    {/* RIGHT ENQUIRY FORM */}
+    <div className="out-kickoff-form-card">
+      <h3>Accelerate projects with top nearshore engineers:</h3>
+
+      <form onSubmit={(e) => e.preventDefault()}>
+        <input
+          type="text"
+          placeholder="Your name"
+          required
+        />
+
+        <input
+          type="email"
+          placeholder="Your work email"
+          required
+        />
+
+        <textarea
+          placeholder="Tell us what you need."
+          rows="5"
+          required
+        />
+
+        <button type="submit">
+          Connect With Us
+        </button>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+{/* =====================================
+          FAQ SECTION
+      ====================================== */}
+
+      <section
+        className="srv-faq-section"
+        aria-labelledby="srv-faq-title"
+      >
+        <div className="srv-container">
+
+          <div className="srv-faq-heading">
+
+            <div>
+              <span className="srv-eyebrow">FREQUENTLY ASKED QUESTIONS</span>
+
+              <h2 id="srv-faq-title">
+                What businesses ask about our software development services<span>.</span>
+              </h2>
+            </div>
+
+            <p>
+              Have questions about our services, technology capabilities
+              or working approach? Explore common questions or contact
+              our team to discuss your requirements.
+            </p>
+
+          </div>
+
+          <div className="srv-faq-grid">
+
+            {faqs.map((faq, index) => (
+              <article
+                className="srv-faq-item"
+                key={faq.question}
+              >
+                <h3>
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setOpenFaq(openFaq === index ? -1 : index)
+                    }
+                    aria-expanded={openFaq === index}
+                    aria-controls={`srv-faq-answer-${index}`}
+                  >
+                    <span>{faq.question}</span>
+
+                    <ChevronRight
+                      size={17}
+                      aria-hidden="true"
+                    />
+                  </button>
+                </h3>
+
+                {openFaq === index && (
+                  <p
+                    id={`srv-faq-answer-${index}`}
+                  >
+                    {faq.answer}
+                  </p>
+                )}
 
               </article>
             ))}
 
           </div>
         </div>
+
+        {/* FAQ SEARCH STRUCTURED DATA */}
+
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(faqStructuredData)
+          }}
+        />
+
       </section>
 
+{/* OUR PEOPLE SECTION */}
 
-      {/* EXISTING CTA */}
+<section
+  className="srv-team-section"
+  aria-labelledby="srv-team-title"
+>
+  <div className="srv-container srv-team-heading">
+    <div>
+      <span className="srv-eyebrow">OUR PEOPLE</span>
 
-      <section className="out-cta">
+      <h2 id="srv-team-title">
+        See why the biggest names in tech choose our
+        software development services<span>.</span>
+      </h2>
+    </div>
+  </div>
 
-        <div className="out-container out-cta-inner">
+  <div
+    className="srv-team-marquee"
+    aria-label="A showcase of professional technology team portraits"
+  >
+    <div className="srv-team-track">
 
-          <div>
-            <span className="out-eyebrow">
-              READY TO EXPLORE THE RIGHT FIT?
-            </span>
+      {/* FIRST IMAGE GROUP */}
 
-            <h2>
-              Let’s find the right way to <em>work together.</em>
-            </h2>
-
-            <p>
-              Tell us about your project, team, or delivery challenge.
-              We can start with a conversation and explore a practical
-              next step.
-            </p>
+      <div className="srv-team-group">
+        {teamImages.map((person) => (
+          <div
+            className="srv-team-image"
+            key={`first-${person.src}`}
+          >
+            <img
+              src={person.src}
+              alt={person.alt}
+              loading="lazy"
+              decoding="async"
+            />
           </div>
+        ))}
+      </div>
 
-          <a href="/contact" className="out-cta-button">
-            Explore outsourcing
-            <ArrowRight size={18} />
-          </a>
+      {/* DUPLICATE GROUP FOR INFINITE LOOP */}
 
-        </div>
+      <div className="srv-team-group" aria-hidden="true">
+        {teamImages.map((person) => (
+          <div
+            className="srv-team-image"
+            key={`second-${person.src}`}
+          >
+            <img
+              src={person.src}
+              alt=""
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+        ))}
+      </div>
 
-        <div className="out-cta-orbit out-cta-orbit-one" />
-        <div className="out-cta-orbit out-cta-orbit-two" />
+    </div>
+  </div>
+</section>
 
-      </section>
-
+      
     </main>
   );
 }

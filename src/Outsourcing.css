@@ -183,8 +183,10 @@
 
 .outsourcing-page .out-how-panel {
   display: grid;
-  grid-template-columns: 1.35fr .9fr;
-  min-height: 410px;
+  grid-template-columns: 1.5fr 1fr;
+  width: 100%;
+  height: 415px;
+  min-height: 415px;
   overflow: hidden;
   border: 1px solid #aeb5bd;
   border-radius: 10px;
@@ -351,11 +353,14 @@
   letter-spacing: 2px;
 }
 
-.outourcing-page .out-also-grid {
+
+.outsourcing-page .out-also-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 65px;
+  align-items: start;
 }
+
 
 .outsourcing-page .out-also-card {
   display: block;
@@ -680,5 +685,2735 @@
 
   .outsourcing-page .out-why-trigger > span {
     font-size: 15px;
+  }
+}
+
+/* HOW WE WORK - MATCH REFERENCE */
+
+.outsourcing-page .out-how-section {
+  padding: 20px 0 55px;
+}
+
+.outsourcing-page .out-how-container {
+  width: min(1520px, calc(100% - 10%));
+}
+
+.outsourcing-page .out-how-heading {
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 45px;
+  align-items: center;
+  margin-bottom: 55px;
+}
+
+.outsourcing-page .out-how-title h2 {
+  font-size: clamp(38px, 3.1vw, 54px);
+  line-height: 1.25;
+  letter-spacing: -1.7px;
+  font-weight: 700;
+}
+
+.outsourcing-page .out-how-description {
+  max-width: 440px;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* MAIN CARD */
+
+.outsourcing-page .out-how-panel {
+  grid-template-columns: 1.5fr 1fr;
+  min-height: 410px;
+  border-radius: 10px;
+}
+
+.outsourcing-page .out-how-panel-content {
+  padding: 35px 40px 30px;
+}
+
+.outsourcing-page .out-how-panel-title {
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.outsourcing-page .out-how-panel-title h3 {
+  font-size: 25px;
+}
+
+.outsourcing-page .out-dot-grid {
+  grid-template-columns: repeat(4, 14px);
+  gap: 4px;
+}
+
+.outsourcing-page .out-dot-grid span {
+  width: 14px;
+  height: 14px;
+}
+
+.outsourcing-page .out-how-features {
+  margin-bottom: 35px;
+}
+
+.outsourcing-page .out-how-feature {
+  padding: 4px 19px;
+}
+
+.outsourcing-page .out-how-feature h4 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.outsourcing-page .out-how-feature p {
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.outsourcing-page .out-how-button {
+  padding: 16px 20px;
+  font-size: 18px;
+}
+
+.outsourcing-page .out-how-image {
+  min-height: 410px;
+}
+
+.outsourcing-page .out-how-image img {
+  min-height: 410px;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 700px) {
+  .outsourcing-page .out-how-heading {
+    grid-template-columns: 1fr;
+    margin-bottom: 35px;
+  }
+
+  .outsourcing-page .out-how-title h2 {
+    font-size: 34px;
+  }
+
+  .outsourcing-page .out-how-panel {
+    grid-template-columns: 1fr;
+  }
+}
+/* MATCH REFERENCE - FEATURE COLUMNS */
+
+.outsourcing-page .out-how-feature {
+  padding: 4px 16px;
+}
+
+.outsourcing-page .out-how-feature:first-child {
+  padding-left: 0;
+}
+
+.outsourcing-page .out-how-feature h4 {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin: 0 0 12px;
+}
+
+.outsourcing-page .out-how-feature p {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.6;
+  margin: 0;
+  color: #46515e;
+}
+/* ALL THREE FEATURE COLUMNS - REFERENCE MATCH */
+
+.outsourcing-page .out-how-features {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.outsourcing-page .out-how-feature {
+  padding: 4px 16px;
+  border-right: 1px solid #c7cbd0;
+}
+
+.outsourcing-page .out-how-feature:first-child {
+  padding-left: 0;
+}
+
+.outsourcing-page .out-how-feature:last-child {
+  padding-right: 0;
+  border-right: 0;
+}
+
+.outsourcing-page .out-how-feature h4 {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin: 0 0 12px;
+}
+
+.outsourcing-page .out-how-feature p {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.6;
+  margin: 0;
+  color: #46515e;
+}
+/* REFERENCE MATCH - SECTION SPACING */
+
+.outsourcing-page .out-how-section {
+  padding-bottom: 40px !important;
+  margin-bottom: 0 !important;
+}
+
+.outsourcing-page .out-also-section {
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
+
+.outsourcing-page .out-also-container {
+  margin-top: 0 !important;
+}
+/* MAIN BOX */
+.outsourcing-page .out-how-panel {
+  grid-template-columns: 1.5fr 1fr;
+  height: 415px;
+  min-height: 415px;
+  overflow: hidden;
+}
+
+/* LEFT CONTENT */
+.outsourcing-page .out-how-panel-content {
+  padding: 35px 40px 30px;
+  justify-content: center;
+}
+
+/* TITLE */
+.outsourcing-page .out-how-panel-title {
+  margin-bottom: 30px;
+}
+
+/* THREE COLUMNS */
+.outsourcing-page .out-how-features {
+  margin-bottom: 30px;
+  align-items: start;
+}
+
+.outsourcing-page .out-how-feature h4 {
+  font-size: 18px;
+  line-height: 1.4;
+  margin-bottom: 10px;
+}
+
+.outsourcing-page .out-how-feature p {
+  font-size: 15px;
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* BUTTON */
+.outsourcing-page .out-how-button {
+  padding: 14px 20px;
+  font-size: 18px;
+  line-height: 1.3;
+  width: fit-content;
+}
+
+/* IMAGE */
+.outsourcing-page .out-how-image {
+  min-height: 0;
+  height: 100%;
+  overflow: hidden;
+  padding: 0;
+}
+
+.outsourcing-page .out-how-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+}
+.outsourcing-page .out-how-feature h4 {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: 10px;
+}
+
+.outsourcing-page .out-how-feature p {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* =================================
+   PROJECT EXPERIENCE SECTION
+================================= */
+
+.outsourcing-page .out-projects-section {
+  padding: 75px 0 90px;
+  background: #ffffff;
+}
+
+.outsourcing-page .out-projects-container {
+  width: min(1520px, calc(100% - 10%));
+  margin: 0 auto;
+}
+
+/* Heading */
+
+.outsourcing-page .out-projects-heading {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  align-items: end;
+  gap: 50px;
+  margin-bottom: 55px;
+}
+
+.outsourcing-page .out-projects-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #46515e;
+  margin-bottom: 18px;
+}
+
+.outsourcing-page .out-projects-heading h2 {
+  font-size: clamp(34px, 3vw, 48px);
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: -1.5px;
+  color: #17191d;
+  margin: 0;
+}
+
+.outsourcing-page .out-projects-heading h2 span {
+  color: #f15b3a;
+}
+
+.outsourcing-page .out-projects-heading > p {
+  border-left: 1px solid #c7cbd0;
+  padding-left: 20px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #46515e;
+  margin: 0;
+}
+
+/* Five cards */
+
+.outsourcing-page .out-projects-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.outsourcing-page .out-project-card {
+  position: relative;
+  min-height: 300px;
+  padding: 28px 24px;
+  background: #f4f5f7;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.outsourcing-page .out-project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+.outsourcing-page .out-project-number {
+  font-size: 12px;
+  font-weight: 600;
+  color: #89919a;
+  margin-bottom: 45px;
+}
+
+.outsourcing-page .out-project-card h3 {
+  font-size: 29px;
+  font-weight: 600;
+  color: #17191d;
+  margin: 0 0 7px;
+  line-height: 1.2;
+}
+
+.outsourcing-page .out-project-card h4 {
+  font-size: 17px;
+  font-weight: 700;
+  color: #17191d;
+  margin: 0 0 15px;
+}
+
+.outsourcing-page .out-project-card p {
+  font-size: 14px;
+  line-height: 1.65;
+  color: #505965;
+  margin: 0;
+}
+
+.outsourcing-page .out-project-arrow {
+  margin-top: auto;
+  padding-top: 25px;
+  font-size: 23px;
+  color: #17191d;
+}
+
+/* Tablet */
+
+@media (max-width: 1100px) {
+  .outsourcing-page .out-projects-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+  .outsourcing-page .out-projects-section {
+    padding: 50px 0;
+  }
+
+  .outsourcing-page .out-projects-heading {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    margin-bottom: 30px;
+  }
+
+  .outsourcing-page .out-projects-heading h2 {
+    font-size: 32px;
+  }
+
+  .outsourcing-page .out-projects-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .outsourcing-page .out-project-card {
+    min-height: 240px;
+  }
+}
+
+/* ==========================================
+   SOFTWARE DEVELOPMENT CASE STUDIES
+========================================== */
+
+.outsourcing-page .out-projects-section {
+  padding: 75px 0 90px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.outsourcing-page .out-projects-container {
+  width: min(1520px, calc(100% - 10%));
+  margin: auto;
+}
+
+.out-projects-heading {
+  display: grid;
+  grid-template-columns: 1.3fr .7fr;
+  align-items: end;
+  gap: 55px;
+  margin-bottom: 55px;
+}
+
+.out-projects-label {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #46515e;
+}
+
+.out-projects-heading h2 {
+  margin: 0;
+  color: #17191d;
+  font-size: clamp(36px, 3.2vw, 48px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+}
+
+.out-projects-heading h2 span {
+  color: #f36b4e;
+}
+
+.out-projects-heading > p {
+  max-width: 480px;
+  margin: 0 0 5px auto;
+  padding-left: 20px;
+  border-left: 1px solid #c7cbd0;
+  color: #46515e;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* CAROUSEL */
+
+.out-case-carousel {
+  width: 100%;
+  overflow: hidden;
+}
+
+.out-case-track {
+  display: flex;
+  gap: 20px;
+  width: 125%;
+  transition: transform .55s cubic-bezier(.22,.61,.36,1);
+}
+
+.outsourcing-page .out-case-card {
+  position: relative;
+  display: flex;
+  flex: 0 0 360px;
+  width: 360px;
+  height: 380px;
+  min-height: 380px;
+  flex-direction: column;
+  padding: 30px;
+  border-radius: 10px;
+  background: #f4f5f7;
+  box-sizing: border-box;
+}
+
+.out-case-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 16px 30px rgba(0,0,0,.09);
+}
+
+.out-case-logo {
+  min-height: 95px;
+  display: flex;
+  align-items: flex-start;
+  color: #20242b;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: -.7px;
+}
+
+.out-case-card > p {
+  margin: 18px 0 0;
+  color: #17191d;
+  font-size: 20px;
+  line-height: 1.48;
+}
+
+.out-case-card mark {
+  padding: 0 2px;
+  background: #ccece3;
+  color: inherit;
+}
+
+.out-case-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 25px;
+  color: #17191d;
+  font-size: 13px;
+  font-weight: 700;
+  opacity: 0;
+  transform: translateY(5px);
+  transition: .25s ease;
+}
+
+.out-case-card:hover .out-case-link {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.out-case-arrow {
+  position: absolute;
+  bottom: 27px;
+  left: 30px;
+  font-size: 21px;
+  color: #17191d;
+  transition: opacity .2s ease;
+}
+
+.out-case-card:hover .out-case-arrow {
+  opacity: 0;
+}
+
+/* NAVIGATION */
+
+.out-case-navigation {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.out-case-navigation button {
+  width: 38px;
+  height: 38px;
+  border: 1px solid #17191d;
+  background: #fff;
+  color: #17191d;
+  font-size: 25px;
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.out-case-navigation button:hover:not(:disabled) {
+  background: #17191d;
+  color: #fff;
+}
+
+.out-case-navigation button:disabled {
+  opacity: .3;
+  cursor: not-allowed;
+}
+
+/* TABLET */
+
+@media (max-width: 1050px) {
+  .out-case-track {
+    width: 166.666%;
+  }
+
+  .out-case-card {
+    flex-basis: calc(20% - 16px);
+  }
+
+  .out-case-card > p {
+    font-size: 17px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  .outsourcing-page .out-projects-section {
+    padding: 50px 0 60px;
+  }
+
+  .out-projects-heading {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-bottom: 30px;
+  }
+
+  .out-projects-heading h2 {
+    font-size: 32px;
+  }
+
+  .out-case-track {
+    width: 500%;
+  }
+
+  .out-case-card {
+    flex-basis: calc(20% - 16px);
+    min-height: 310px;
+    padding: 28px 22px;
+  }
+
+  .out-case-logo {
+    min-height: 75px;
+    font-size: 20px;
+  }
+
+  .out-case-card > p {
+    font-size: 18px;
+  }
+
+  .out-case-link {
+    opacity: 1;
+    transform: none;
+  }
+
+  .out-case-arrow {
+    display: none;
+  }
+}
+
+/* =========================================
+   CUSTOM SOFTWARE SOLUTIONS
+========================================= */
+
+.outsourcing-page .out-solutions-section {
+  width: 100%;
+  padding: 85px 0 95px;
+  background: #f5f6f8;
+}
+
+.outsourcing-page .out-solutions-container {
+  width: min(1520px, calc(100% - 13%));
+  margin: 0 auto;
+}
+
+.outsourcing-page .out-solutions-heading {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  align-items: center;
+  gap: 55px;
+  margin-bottom: 65px;
+}
+
+.out-solutions-eyebrow {
+  display: block;
+  margin-bottom: 16px;
+  color: #354353;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.outsourcing-page .out-solutions-heading h2 {
+  margin: 0;
+  color: #111820;
+  font-family: Manrope, sans-serif;
+  font-size: clamp(36px, 3vw, 48px);
+  font-weight: 750;
+  line-height: 1.3;
+  letter-spacing: -1.6px;
+}
+
+.out-solutions-heading h2 span {
+  color: #f36b4e;
+}
+
+.outsourcing-page .out-solutions-heading > p {
+  margin: 25px 0 0;
+  padding-left: 20px;
+  border-left: 1px solid #c5cbd1;
+  color: #46515e;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+/* CARDS GRID */
+
+.outsourcing-page .out-solutions-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.outsourcing-page .out-solution-card {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  min-height: 235px;
+  flex-direction: column;
+  padding: 28px;
+  border-radius: 11px;
+  background: #ffffff;
+  color: #111820;
+  text-decoration: none;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.outsourcing-page .out-solution-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, .07);
+}
+
+.outsourcing-page .out-solution-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 15px;
+}
+
+.out-solution-icon {
+  display: flex;
+  width: 54px;
+  height: 54px;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: 11px;
+  color: #ffffff;
+}
+
+.out-solution-icon.orange { background: #d95432; }
+.out-solution-icon.navy { background: #174b91; }
+.out-solution-icon.dark { background: #292e35; }
+.out-solution-icon.yellow { background: #dfa000; }
+.out-solution-icon.blue { background: #1766c4; }
+.out-solution-icon.green { background: #159675; }
+
+.outsourcing-page .out-solution-title h3 {
+  margin: 0;
+  color: #111820;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -.4px;
+}
+
+.outsourcing-page .out-solution-card > p {
+  margin: 0;
+  padding-bottom: 28px;
+  color: #303943;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.out-solution-arrow {
+  position: absolute;
+  right: 28px;
+  bottom: 25px;
+  color: #17191d;
+  transition: transform .25s ease;
+}
+
+.out-solution-card:hover .out-solution-arrow {
+  transform: translateX(5px);
+}
+
+/* ALL SOLUTIONS LINK */
+
+.out-solutions-footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 35px;
+}
+
+.out-solutions-footer a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #2875c9;
+  color: #2875c9;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.out-solutions-footer a:hover {
+  color: #f36b4e;
+  border-color: #f36b4e;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .outsourcing-page .out-solutions-container {
+    width: 90%;
+  }
+
+  .outsourcing-page .out-solutions-heading {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    margin-bottom: 35px;
+  }
+
+  .outsourcing-page .out-solutions-heading > p {
+    max-width: 600px;
+    margin-top: 0;
+  }
+
+  .outsourcing-page .out-solutions-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .outsourcing-page .out-solutions-section {
+    padding: 60px 0;
+  }
+
+  .outsourcing-page .out-solutions-container {
+    width: 90%;
+  }
+
+  .outsourcing-page .out-solutions-heading h2 {
+    font-size: 32px;
+    letter-spacing: -1px;
+  }
+
+  .outsourcing-page .out-solutions-heading > p {
+    padding-left: 14px;
+    font-size: 13px;
+  }
+
+  .outsourcing-page .out-solutions-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .outsourcing-page .out-solution-card {
+    min-height: 215px;
+    padding: 23px;
+  }
+
+  .outsourcing-page .out-solution-title h3 {
+    font-size: 17px;
+  }
+
+  .outsourcing-page .out-solution-card > p {
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   COMPREHENSIVE TECH COVERAGE
+========================================= */
+
+.outsourcing-page .out-tech-section {
+  width: 100%;
+  padding: 75px 0 85px;
+  background: #f5f6f8;
+  border-bottom: 1px solid #d9dce0;
+}
+
+.outsourcing-page .out-tech-container {
+  width: min(1520px, calc(100% - 13%));
+  margin: 0 auto;
+}
+
+.outsourcing-page .out-tech-heading {
+  display: grid;
+  grid-template-columns: 1.3fr .7fr;
+  align-items: center;
+  gap: 55px;
+  margin-bottom: 55px;
+}
+
+.out-tech-eyebrow {
+  display: block;
+  margin-bottom: 15px;
+  color: #354353;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.outsourcing-page .out-tech-heading h2 {
+  margin: 0;
+  color: #111820;
+  font-family: Manrope, sans-serif;
+  font-size: clamp(34px, 2.7vw, 44px);
+  font-weight: 750;
+  line-height: 1.3;
+  letter-spacing: -1.4px;
+}
+
+.out-tech-heading h2 u {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.out-tech-heading h2 span {
+  color: #f36b4e;
+}
+
+.outsourcing-page .out-tech-heading > p {
+  margin: 20px 0 0;
+  padding-left: 18px;
+  border-left: 1px solid #c5cbd1;
+  color: #46515e;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* HORIZONTAL TECHNOLOGY TRACK */
+
+.outsourcing-page .out-tech-track {
+  display: grid;
+  grid-auto-columns: 220px;
+  grid-auto-flow: column;
+  gap: 22px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  padding: 5px 0 15px;
+  scroll-snap-type: x mandatory;
+}
+
+.out-tech-track::-webkit-scrollbar {
+  display: none;
+}
+
+.out-tech-category {
+  min-width: 0;
+  scroll-snap-align: start;
+}
+
+.out-tech-category h4 {
+  margin: 0 0 14px;
+  color: #394553;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+
+.out-tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.out-tech-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 8px 10px;
+  border: 1px solid #e9ebee;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #303943;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: border-color .2s ease, transform .2s ease;
+}
+
+.out-tech-item:hover {
+  border-color: #2875c9;
+  transform: translateY(-2px);
+}
+
+.out-tech-item img {
+  width: 19px;
+  height: 19px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+
+/* BOTTOM CONTROLS */
+
+.out-tech-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.out-tech-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #2875c9;
+  color: #2875c9;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.out-tech-controls {
+  display: flex;
+  gap: 7px;
+}
+
+.out-tech-controls button {
+  display: flex;
+  width: 32px;
+  height: 32px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #aeb5bd;
+  border-radius: 3px;
+  background: transparent;
+  color: #252b32;
+  font-size: 23px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background .2s ease, color .2s ease;
+}
+
+.out-tech-controls button:hover {
+  background: #202a36;
+  color: #ffffff;
+  border-color: #202a36;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .outsourcing-page .out-tech-container {
+    width: 90%;
+  }
+
+  .outsourcing-page .out-tech-heading {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    margin-bottom: 35px;
+  }
+
+  .outsourcing-page .out-tech-heading > p {
+    max-width: 600px;
+    margin-top: 0;
+  }
+
+  .outsourcing-page .out-tech-track {
+    grid-auto-columns: 200px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .outsourcing-page .out-tech-section {
+    padding: 55px 0 65px;
+  }
+
+  .outsourcing-page .out-tech-heading h2 {
+    font-size: 30px;
+    letter-spacing: -1px;
+  }
+
+  .outsourcing-page .out-tech-heading > p {
+    font-size: 12px;
+  }
+
+  .outsourcing-page .out-tech-track {
+    grid-auto-columns: 190px;
+    gap: 18px;
+  }
+
+  .out-tech-bottom {
+    margin-top: 15px;
+  }
+}
+
+/* FIX: TECHNOLOGY CATEGORY WIDTH AND WRAPPING */
+
+.outsourcing-page .out-tech-track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 280px;
+  gap: 22px;
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  padding: 5px 0 15px;
+  scroll-snap-type: x mandatory;
+}
+
+.outsourcing-page .out-tech-category {
+  width: 280px;
+  min-width: 280px;
+  max-width: 280px;
+  min-height: 180px;
+  box-sizing: border-box;
+  overflow: hidden;
+  scroll-snap-align: start;
+}
+
+.outsourcing-page .out-tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  align-content: flex-start;
+  width: 100%;
+  max-width: 100%;
+  gap: 10px;
+}
+
+.outsourcing-page .out-tech-item {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  max-width: 100%;
+  box-sizing: border-box;
+  white-space: nowrap;
+}
+
+/* TABLET */
+@media (max-width: 1000px) {
+  .outsourcing-page .out-tech-track {
+    grid-auto-columns: 240px;
+  }
+
+  .outsourcing-page .out-tech-category {
+    width: 240px;
+    min-width: 240px;
+    max-width: 240px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .outsourcing-page .out-tech-track {
+    grid-auto-columns: 220px;
+  }
+
+  .outsourcing-page .out-tech-category {
+    width: 220px;
+    min-width: 220px;
+    max-width: 220px;
+  }
+}
+
+/* =========================================
+   AI-ASSISTED SOFTWARE DEVELOPMENT
+========================================= */
+
+.outsourcing-page .out-ai-section {
+  width: 100%;
+  padding: 100px 0;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.outsourcing-page .out-ai-container {
+  width: min(1520px, calc(100% - 12%));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.65fr .75fr;
+  align-items: center;
+  gap: 60px;
+}
+
+/* LEFT CONTENT */
+
+.out-ai-eyebrow {
+  display: block;
+  margin-bottom: 20px;
+  color: #354353;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.outsourcing-page .out-ai-content h2 {
+  margin: 0 0 24px;
+  color: #111820;
+  font-family: Manrope, sans-serif;
+  font-size: clamp(38px, 3.2vw, 56px);
+  font-weight: 750;
+  line-height: 1.2;
+  letter-spacing: -1.8px;
+}
+
+.outsourcing-page .out-ai-content p {
+  max-width: 1000px;
+  margin: 0;
+  color: #46515e;
+  font-size: 21px;
+  line-height: 1.75;
+}
+
+/* RIGHT IMAGE */
+
+.outsourcing-page .out-ai-visual {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.outsourcing-page .out-ai-visual img {
+  display: block;
+  width: 100%;
+  max-width: 460px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .outsourcing-page .out-ai-container {
+    width: 90%;
+    grid-template-columns: 1fr .7fr;
+    gap: 30px;
+  }
+
+  .outsourcing-page .out-ai-content h2 {
+    font-size: 38px;
+  }
+
+  .outsourcing-page .out-ai-content p {
+    font-size: 17px;
+  }
+
+  .outsourcing-page .out-ai-visual img {
+    max-width: 350px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .outsourcing-page .out-ai-section {
+    padding: 65px 0;
+  }
+
+  .outsourcing-page .out-ai-container {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .outsourcing-page .out-ai-content h2 {
+    font-size: 34px;
+    letter-spacing: -1px;
+  }
+
+  .outsourcing-page .out-ai-content p {
+    font-size: 16px;
+  }
+
+  .outsourcing-page .out-ai-visual {
+    justify-content: center;
+  }
+
+  .outsourcing-page .out-ai-visual img {
+    max-width: 380px;
+  }
+}
+
+/* =========================================
+   NEARSHORE COMPARISON SECTION
+========================================= */
+
+.outsourcing-page .out-compare-section {
+  width: 100%;
+  padding: 85px 0 95px;
+  background: #f5f6f8;
+  overflow: hidden;
+}
+
+.outsourcing-page .out-compare-container {
+  width: min(1370px, calc(100% - 12%));
+  margin: 0 auto;
+}
+
+/* SECTION HEADING */
+
+.outsourcing-page .out-compare-heading {
+  display: grid;
+  grid-template-columns: 1.3fr .7fr;
+  align-items: center;
+  gap: 55px;
+  margin-bottom: 65px;
+}
+
+.out-compare-eyebrow {
+  display: block;
+  margin-bottom: 16px;
+  color: #354353;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.outsourcing-page .out-compare-heading h2 {
+  margin: 0;
+  color: #111820;
+  font-family: Manrope, sans-serif;
+  font-size: clamp(36px, 3vw, 46px);
+  font-weight: 750;
+  line-height: 1.3;
+  letter-spacing: -1.3px;
+}
+
+.out-compare-heading h2 span {
+  color: #f36b4e;
+}
+
+.outsourcing-page .out-compare-heading > p {
+  margin: 15px 0 0;
+  padding-left: 17px;
+  border-left: 1px solid #c5cbd1;
+  color: #46515e;
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+/* COMPARISON TABLE */
+
+.outsourcing-page .out-compare-table {
+  display: grid;
+  grid-template-columns: 180px 1.35fr 1fr 1fr;
+  align-items: stretch;
+  gap: 0 16px;
+}
+
+/* LEFT LABELS */
+
+.out-compare-labels {
+  display: flex;
+  flex-direction: column;
+  padding-top: 93px;
+}
+
+.out-compare-label-space {
+  display: none;
+}
+
+.out-compare-labels > div:not(.out-compare-label-space) {
+  display: flex;
+  align-items: center;
+  min-height: 60px;
+  border-bottom: 1px solid #d5d8dc;
+  color: #303943;
+  font-size: 13px;
+  font-weight: 750;
+}
+
+/* COMPARISON COLUMNS */
+
+.out-compare-column {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  text-align: center;
+}
+
+.out-compare-column-heading {
+  display: flex;
+  min-height: 93px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 8px;
+  border-bottom: 1px solid #d5d8dc;
+}
+
+.out-compare-column-heading > span {
+  color: #7c858d;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.out-compare-column-heading h3 {
+  margin: 0;
+  color: #414951;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.out-compare-featured .out-compare-column-heading h3 {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #111820;
+  font-size: 21px;
+}
+
+.out-compare-brand-mark {
+  color: #ef6549;
+  font-size: 25px;
+}
+
+/* WHITE FEATURED CARD */
+
+.out-compare-featured {
+  padding: 0 22px 20px;
+  border-radius: 17px;
+  background: #ffffff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, .08);
+}
+
+.out-compare-value {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60px;
+  padding: 8px 5px;
+  border-bottom: 1px solid #d5d8dc;
+  color: #333b44;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.out-compare-featured .out-compare-value {
+  border-color: #d5d8dc;
+}
+
+/* CTA BUTTON */
+
+.out-compare-cta {
+  display: flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 14px;
+  border-radius: 8px;
+  background: #159875;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 750;
+  text-decoration: none;
+  transition: background .25s ease, transform .25s ease;
+}
+
+.out-compare-cta:hover {
+  background: #107c60;
+  transform: translateY(-2px);
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .outsourcing-page .out-compare-container {
+    width: 90%;
+  }
+
+  .outsourcing-page .out-compare-heading {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .outsourcing-page .out-compare-table {
+    grid-template-columns: 145px 1.2fr 1fr 1fr;
+    gap: 0 9px;
+  }
+
+  .out-compare-featured {
+    padding: 0 12px 16px;
+  }
+
+  .out-compare-column-heading h3 {
+    font-size: 16px;
+  }
+
+  .out-compare-value {
+    font-size: 11px;
+  }
+
+  .out-compare-labels > div:not(.out-compare-label-space) {
+    font-size: 11px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .outsourcing-page .out-compare-section {
+    padding: 60px 0;
+  }
+
+  .outsourcing-page .out-compare-heading h2 {
+    font-size: 32px;
+  }
+
+  .outsourcing-page .out-compare-table {
+    grid-template-columns: 125px 210px 180px 180px;
+    width: max-content;
+    min-width: 100%;
+    gap: 8px;
+    overflow-x: auto;
+  }
+
+  .out-compare-labels {
+    padding-top: 85px;
+  }
+
+  .out-compare-column-heading {
+    min-height: 85px;
+  }
+
+  .out-compare-featured {
+    padding: 0 10px 14px;
+  }
+
+  .out-compare-value,
+  .out-compare-labels > div:not(.out-compare-label-space) {
+    min-height: 58px;
+    font-size: 10px;
+  }
+
+  .out-compare-column-heading h3 {
+    font-size: 15px;
+  }
+}
+.out-compare-featured .out-compare-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 0;
+  color: #111820;
+  font-size: 21px;
+  font-weight: 750;
+}
+
+.out-compare-brand img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+}
+
+@media (max-width: 650px) {
+  .out-compare-brand img {
+    width: 34px;
+    height: 34px;
+  }
+}
+
+/* =========================================
+   SOFTWARE DEVELOPMENT PROCESS
+========================================= */
+
+.outsourcing-page .out-process-section {
+  width: 100%;
+  padding: 85px 0 95px;
+  background: #f5f6f8;
+  overflow: hidden;
+}
+
+.outsourcing-page .out-process-container {
+  width: min(1440px, calc(100% - 12%));
+  margin: 0 auto;
+}
+
+/* HEADING */
+
+.outsourcing-page .out-process-heading {
+  display: grid;
+  grid-template-columns: 1.3fr .7fr;
+  align-items: center;
+  gap: 55px;
+  margin-bottom: 65px;
+}
+
+.out-process-eyebrow {
+  display: block;
+  margin-bottom: 17px;
+  color: #354353;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.outsourcing-page .out-process-heading h2 {
+  margin: 0;
+  color: #111820;
+  font-family: Manrope, sans-serif;
+  font-size: clamp(40px, 3.4vw, 56px);
+  font-weight: 750;
+  line-height: 1.25;
+  letter-spacing: -1.7px;
+}
+
+.outsourcing-page .out-process-heading > p {
+  margin: 15px 0 0;
+  padding-left: 20px;
+  border-left: 1px solid #c5cbd1;
+  color: #46515e;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* MAIN TWO COLUMN LAYOUT */
+
+.outsourcing-page .out-process-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 28px;
+}
+
+/* LEFT TABS */
+
+.outsourcing-page .out-process-tabs {
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+}
+
+.outsourcing-page .out-process-tab {
+  display: flex;
+  width: 100%;
+  min-height: 84px;
+  align-items: center;
+  gap: 19px;
+  padding: 15px 19px;
+  border: 1px solid transparent;
+  border-radius: 17px;
+  background: #ffffff;
+  color: #52606b;
+  text-align: left;
+  font-family: inherit;
+  font-size: 23px;
+  font-weight: 450;
+  cursor: pointer;
+  transition: background .25s ease,
+    color .25s ease,
+    box-shadow .25s ease,
+    transform .25s ease;
+}
+
+.outsourcing-page .out-process-tab:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 18px rgba(0, 0, 0, .05);
+}
+
+.outsourcing-page .out-process-tab.active {
+  color: #111820;
+  background: #ffffff;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, .08);
+}
+
+/* GREEN ICON BOX */
+
+.outsourcing-page .out-process-icon {
+  display: flex;
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 11px;
+  background: #159875;
+  color: #ffffff;
+}
+
+/* RIGHT DESCRIPTION CARD */
+
+.outsourcing-page .out-process-description {
+  min-height: 305px;
+  padding: 37px 38px;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 9px 18px rgba(0, 0, 0, .07);
+  animation: outProcessFade .3s ease;
+}
+
+.outsourcing-page .out-process-description p {
+  margin: 0 0 19px;
+  color: #111820;
+  font-size: 21px;
+  line-height: 1.7;
+}
+
+.outsourcing-page .out-process-description p:last-child {
+  margin-bottom: 0;
+}
+
+@keyframes outProcessFade {
+  from {
+    opacity: 0;
+    transform: translateY(7px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .outsourcing-page .out-process-container {
+    width: 90%;
+  }
+
+  .outsourcing-page .out-process-heading {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-bottom: 40px;
+  }
+
+  .outsourcing-page .out-process-heading > p {
+    max-width: 650px;
+    margin-top: 0;
+  }
+
+  .outsourcing-page .out-process-content {
+    gap: 18px;
+  }
+
+  .outsourcing-page .out-process-tab {
+    min-height: 70px;
+    font-size: 17px;
+  }
+
+  .outsourcing-page .out-process-description {
+    padding: 28px;
+  }
+
+  .outsourcing-page .out-process-description p {
+    font-size: 17px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .outsourcing-page .out-process-section {
+    padding: 60px 0 70px;
+  }
+
+  .outsourcing-page .out-process-heading h2 {
+    font-size: 34px;
+    letter-spacing: -1px;
+  }
+
+  .outsourcing-page .out-process-content {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .outsourcing-page .out-process-tabs {
+    gap: 12px;
+  }
+
+  .outsourcing-page .out-process-tab {
+    min-height: 65px;
+    gap: 13px;
+    padding: 10px 13px;
+    border-radius: 12px;
+    font-size: 15px;
+  }
+
+  .outsourcing-page .out-process-icon {
+    width: 42px;
+    height: 42px;
+    flex-basis: 42px;
+  }
+
+  .outsourcing-page .out-process-description {
+    min-height: 0;
+    padding: 23px;
+    border-radius: 14px;
+  }
+
+  .outsourcing-page .out-process-description p {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+}
+
+/* =========================================
+   OUTSOURCING - KICKOFF / ENQUIRY SECTION
+========================================= */
+
+.out-service-import-section.srv-kickoff {
+  position: relative;
+  width: 100%;
+  padding: 75px 0 85px;
+  background: #111111 !important;
+  color: #ffffff;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* MAIN LAYOUT */
+
+.outsourcing-page .srv-kickoff-layout {
+  width: min(1610px, calc(100% - 100px));
+  max-width: none;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 537px;
+  align-items: center;
+  gap: 75px;
+  box-sizing: border-box;
+}
+
+/* LEFT HEADING */
+
+.outsourcing-page .srv-kickoff-copy h2 {
+  max-width: 750px;
+  margin: 0 0 55px;
+  color: #ffffff !important;
+  font-size: clamp(40px, 4vw, 62px);
+  font-weight: 750;
+  line-height: 1.16;
+  letter-spacing: -1.8px;
+}
+
+/* STEPS */
+
+.outsourcing-page .srv-kickoff-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.outsourcing-page .srv-kickoff-step {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  min-height: 115px;
+}
+
+.outsourcing-page .srv-kickoff-step:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 67px;
+  left: 32px;
+  height: 48px;
+  border-left: 1px dashed #15966f;
+}
+
+.outsourcing-page .srv-step-icon {
+  display: grid;
+  width: 67px;
+  height: 67px;
+  flex: 0 0 67px;
+  place-items: center;
+  border: 1px solid #15966f;
+  border-radius: 50%;
+  color: #ffffff;
+  background: transparent;
+}
+
+.outsourcing-page .srv-step-icon svg {
+  width: 27px;
+  height: 27px;
+}
+
+.outsourcing-page .srv-kickoff-step h3 {
+  margin: 7px 0 10px;
+  color: #ffffff !important;
+  font-size: 20px;
+  font-weight: 750;
+  line-height: 1.4;
+}
+
+.outsourcing-page .srv-kickoff-step p {
+  max-width: 650px;
+  margin: 0;
+  color: #d1d1d1 !important;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* RIGHT FORM */
+
+.outsourcing-page .srv-kickoff-form {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 42px 37px 35px;
+  border-radius: 20px;
+  background: #ffffff !important;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, .2);
+  box-sizing: border-box;
+  opacity: 1;
+  transform: none;
+}
+
+.outsourcing-page .srv-kickoff-form h3 {
+  margin: 0 0 30px;
+  color: #151515 !important;
+  font-size: 27px;
+  font-weight: 750;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.outsourcing-page .srv-kickoff-form input,
+.outsourcing-page .srv-kickoff-form textarea {
+  display: block;
+  width: 100%;
+  margin: 0 0 22px;
+  padding: 17px;
+  border: 1px solid #cbd0d6;
+  border-radius: 11px;
+  outline: none;
+  background: #ffffff;
+  color: #222222;
+  font-family: inherit;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+.outsourcing-page .srv-kickoff-form input {
+  min-height: 65px;
+}
+
+.outsourcing-page .srv-kickoff-form textarea {
+  min-height: 148px;
+  resize: vertical;
+}
+
+.outsourcing-page .srv-kickoff-form input:focus,
+.outsourcing-page .srv-kickoff-form textarea:focus {
+  border-color: #fa5b3a;
+  box-shadow: 0 0 0 3px rgba(250, 91, 58, .1);
+}
+
+.outsourcing-page .srv-kickoff-form button {
+  display: flex;
+  width: 100%;
+  min-height: 67px;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 10px;
+  background: #fa5b3a;
+  color: #ffffff;
+  font-size: 19px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background .25s ease;
+}
+
+.outsourcing-page .srv-kickoff-form button:hover {
+  background: #e94e30;
+}
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+  .outsourcing-page .srv-kickoff-layout {
+    width: 90%;
+    grid-template-columns: minmax(0, 1fr) 420px;
+    gap: 35px;
+  }
+
+  .outsourcing-page .srv-kickoff-form {
+    padding: 32px 25px;
+  }
+
+  .outsourcing-page .srv-kickoff-copy h2 {
+    font-size: 43px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .out-service-import-section.srv-kickoff {
+    padding: 60px 0;
+  }
+
+  .outsourcing-page .srv-kickoff-layout {
+    width: 90%;
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .outsourcing-page .srv-kickoff-copy h2 {
+    margin-bottom: 38px;
+    font-size: 37px;
+  }
+
+  .outsourcing-page .srv-kickoff-step {
+    gap: 17px;
+    min-height: 105px;
+  }
+
+  .outsourcing-page .srv-step-icon {
+    width: 55px;
+    height: 55px;
+    flex-basis: 55px;
+  }
+
+  .outsourcing-page .srv-kickoff-step:not(:last-child)::after {
+    top: 56px;
+    left: 27px;
+    height: 43px;
+  }
+
+  .outsourcing-page .srv-kickoff-step h3 {
+    font-size: 16px;
+  }
+
+  .outsourcing-page .srv-kickoff-step p {
+    font-size: 13px;
+  }
+
+  .outsourcing-page .srv-kickoff-form {
+    max-width: 540px;
+    justify-self: center;
+    padding: 30px 22px;
+  }
+
+  .outsourcing-page .srv-kickoff-form h3 {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 390px) {
+  .outsourcing-page .srv-kickoff-copy h2 {
+    font-size: 32px;
+  }
+
+  .outsourcing-page .srv-kickoff-layout {
+    width: calc(100% - 30px);
+  }
+}
+
+/* =========================================
+   KICK OFF PROJECTS SECTION
+========================================= */
+
+.outsourcing-page .out-kickoff-section {
+  width: 100%;
+  padding: 75px 0 85px;
+  background: #111111;
+  color: #ffffff;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.outsourcing-page .out-kickoff-container {
+  width: min(1610px, calc(100% - 100px));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 537px;
+  align-items: center;
+  gap: 75px;
+  box-sizing: border-box;
+}
+
+/* LEFT CONTENT */
+
+.outsourcing-page .out-kickoff-left h2 {
+  max-width: 750px;
+  margin: 0 0 55px;
+  color: #ffffff;
+  font-size: clamp(40px, 4vw, 62px);
+  font-weight: 750;
+  line-height: 1.16;
+  letter-spacing: -1.8px;
+}
+
+/* STEPS */
+
+.outsourcing-page .out-kickoff-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.outsourcing-page .out-kickoff-step {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  min-height: 115px;
+}
+
+.outsourcing-page .out-kickoff-step:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 67px;
+  left: 32px;
+  height: 48px;
+  border-left: 1px dashed #15966f;
+}
+
+/* CIRCULAR ICONS */
+
+.outsourcing-page .out-kickoff-icon {
+  width: 67px;
+  height: 67px;
+  flex: 0 0 67px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #15966f;
+  border-radius: 50%;
+  color: #ffffff;
+  background: transparent;
+  box-sizing: border-box;
+}
+
+.outsourcing-page .out-kickoff-icon svg {
+  width: 27px;
+  height: 27px;
+  stroke-width: 1.8;
+}
+
+/* STEP TEXT */
+
+.outsourcing-page .out-kickoff-step-content {
+  padding-top: 3px;
+}
+
+.outsourcing-page .out-kickoff-step-content h3 {
+  margin: 4px 0 10px;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 750;
+  line-height: 1.4;
+}
+
+.outsourcing-page .out-kickoff-step-content p {
+  max-width: 650px;
+  margin: 0;
+  color: #d1d1d1;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* RIGHT FORM CARD */
+
+.outsourcing-page .out-kickoff-form-card {
+  width: 100%;
+  padding: 42px 37px 35px;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.2);
+  box-sizing: border-box;
+}
+
+.outsourcing-page .out-kickoff-form-card > h3 {
+  margin: 0 0 30px;
+  color: #151515;
+  font-size: 27px;
+  font-weight: 750;
+  line-height: 1.4;
+  text-align: center;
+}
+
+/* FORM INPUTS */
+
+.outsourcing-page .out-kickoff-form-card form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.outsourcing-page .out-kickoff-form-card input,
+.outsourcing-page .out-kickoff-form-card textarea {
+  display: block;
+  width: 100%;
+  margin: 0 0 22px;
+  padding: 17px;
+  border: 1px solid #cbd0d6;
+  border-radius: 11px;
+  outline: none;
+  background: #ffffff;
+  color: #222222;
+  font-family: inherit;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+.outsourcing-page .out-kickoff-form-card input {
+  min-height: 65px;
+}
+
+.outsourcing-page .out-kickoff-form-card textarea {
+  min-height: 148px;
+  resize: vertical;
+}
+
+.outsourcing-page .out-kickoff-form-card input:focus,
+.outsourcing-page .out-kickoff-form-card textarea:focus {
+  border-color: #fa5b3a;
+  box-shadow: 0 0 0 3px rgba(250, 91, 58, 0.1);
+}
+
+.outsourcing-page .out-kickoff-form-card input::placeholder,
+.outsourcing-page .out-kickoff-form-card textarea::placeholder {
+  color: #87909a;
+}
+
+/* SUBMIT BUTTON */
+
+.outsourcing-page .out-kickoff-form-card button {
+  display: flex;
+  width: 100%;
+  min-height: 67px;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 10px;
+  background: #fa5b3a;
+  color: #ffffff;
+  font-size: 19px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.outsourcing-page .out-kickoff-form-card button:hover {
+  background: #e94e30;
+}
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+  .outsourcing-page .out-kickoff-container {
+    width: 90%;
+    grid-template-columns: minmax(0, 1fr) 420px;
+    gap: 35px;
+  }
+
+  .outsourcing-page .out-kickoff-left h2 {
+    font-size: 43px;
+  }
+
+  .outsourcing-page .out-kickoff-form-card {
+    padding: 32px 25px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .outsourcing-page .out-kickoff-section {
+    padding: 60px 0;
+  }
+
+  .outsourcing-page .out-kickoff-container {
+    width: 90%;
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .outsourcing-page .out-kickoff-left h2 {
+    margin-bottom: 38px;
+    font-size: 37px;
+  }
+
+  .outsourcing-page .out-kickoff-step {
+    gap: 17px;
+    min-height: 105px;
+  }
+
+  .outsourcing-page .out-kickoff-icon {
+    width: 55px;
+    height: 55px;
+    flex-basis: 55px;
+  }
+
+  .outsourcing-page .out-kickoff-step:not(:last-child)::after {
+    top: 56px;
+    left: 27px;
+    height: 43px;
+  }
+
+  .outsourcing-page .out-kickoff-step-content h3 {
+    font-size: 16px;
+  }
+
+  .outsourcing-page .out-kickoff-step-content p {
+    font-size: 13px;
+  }
+
+  .outsourcing-page .out-kickoff-form-card {
+    max-width: 540px;
+    justify-self: center;
+    padding: 30px 22px;
+  }
+
+  .outsourcing-page .out-kickoff-form-card > h3 {
+    font-size: 22px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 390px) {
+  .outsourcing-page .out-kickoff-container {
+    width: calc(100% - 30px);
+  }
+
+  .outsourcing-page .out-kickoff-left h2 {
+    font-size: 32px;
+  }
+}
+
+/* =========================================
+   FAQ SECTION
+========================================= */
+
+.outsourcing-page .srv-faq-section {
+  width: 100%;
+  padding: 90px 0 100px;
+  background: #111111;
+  color: #ffffff;
+  box-sizing: border-box;
+}
+
+.outsourcing-page .srv-faq-section .srv-container {
+  width: min(1610px, calc(100% - 100px));
+  margin: 0 auto;
+}
+
+/* FAQ HEADING */
+
+.outsourcing-page .srv-faq-heading {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  align-items: center;
+  gap: 65px;
+  margin-bottom: 65px;
+}
+
+.outsourcing-page .srv-faq-heading > div {
+  min-width: 0;
+}
+
+.outsourcing-page .srv-faq-heading .srv-eyebrow {
+  display: block;
+  margin-bottom: 20px;
+  color: #c7c7c7;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.outsourcing-page .srv-faq-heading h2 {
+  max-width: 850px;
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(36px, 3.2vw, 50px);
+  font-weight: 750;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+}
+
+.outsourcing-page .srv-faq-heading h2 span {
+  color: #fa5b3a;
+}
+
+.outsourcing-page .srv-faq-heading > p {
+  margin: 15px 0 0;
+  padding-left: 22px;
+  border-left: 1px solid #555555;
+  color: #c9c9c9;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* FAQ GRID */
+
+.outsourcing-page .srv-faq-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 65px;
+  align-items: start;
+}
+
+/* FAQ ITEM */
+
+.outsourcing-page .srv-faq-item {
+  min-width: 0;
+  border-bottom: 1px solid #393939;
+}
+
+.outsourcing-page .srv-faq-item h3 {
+  margin: 0;
+}
+
+.outsourcing-page .srv-faq-item h3 button {
+  display: flex;
+  width: 100%;
+  min-height: 88px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 22px 5px 22px 0;
+
+  border: none;
+  background: transparent;
+  color: #ffffff;
+
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 750;
+  line-height: 1.5;
+  text-align: left;
+
+  cursor: pointer;
+}
+
+/* FAQ ARROW */
+
+.outsourcing-page .srv-faq-item h3 button svg {
+  flex: 0 0 18px;
+  color: #fa5b3a;
+  transition: transform 0.3s ease;
+}
+
+.outsourcing-page .srv-faq-item h3 button[aria-expanded="true"] svg {
+  transform: rotate(90deg);
+}
+
+/* FAQ ANSWER */
+
+.outsourcing-page .srv-faq-item > p {
+  margin: -5px 30px 25px 0;
+  color: #c7c7c7;
+  font-size: 14px;
+  line-height: 1.8;
+  animation: srvFaqReveal 0.3s ease;
+}
+
+@keyframes srvFaqReveal {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* HOVER */
+
+.outsourcing-page .srv-faq-item h3 button:hover {
+  color: #fa7358;
+}
+
+.outsourcing-page .srv-faq-item h3 button:focus-visible {
+  outline: 2px solid #fa5b3a;
+  outline-offset: 4px;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .outsourcing-page .srv-faq-section .srv-container {
+    width: 90%;
+  }
+
+  .outsourcing-page .srv-faq-heading {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-bottom: 40px;
+  }
+
+  .outsourcing-page .srv-faq-heading > p {
+    max-width: 650px;
+    margin-top: 0;
+  }
+
+  .outsourcing-page .srv-faq-grid {
+    column-gap: 35px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  .outsourcing-page .srv-faq-section {
+    padding: 60px 0 70px;
+  }
+
+  .outsourcing-page .srv-faq-section .srv-container {
+    width: calc(100% - 40px);
+  }
+
+  .outsourcing-page .srv-faq-heading {
+    gap: 18px;
+    margin-bottom: 35px;
+  }
+
+  .outsourcing-page .srv-faq-heading h2 {
+    font-size: 34px;
+    letter-spacing: -0.8px;
+  }
+
+  .outsourcing-page .srv-faq-heading > p {
+    padding-left: 15px;
+    font-size: 13px;
+  }
+
+  .outsourcing-page .srv-faq-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .outsourcing-page .srv-faq-item h3 button {
+    min-height: 75px;
+    font-size: 14px;
+  }
+
+  .outsourcing-page .srv-faq-item > p {
+    font-size: 13px;
+    margin-right: 20px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 390px) {
+  .outsourcing-page .srv-faq-heading h2 {
+    font-size: 29px;
+  }
+
+  .outsourcing-page .srv-faq-section .srv-container {
+    width: calc(100% - 30px);
+  }
+}
+
+/* =====================================
+   OUR PEOPLE - INFINITE IMAGE MARQUEE
+===================================== */
+
+.srv-team-section {
+  width: 100%;
+  padding: 55px 0 40px;
+  background: #111111;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.srv-team-section .srv-team-heading {
+  width: min(1610px, calc(100% - 10%));
+  margin: 0 auto 70px;
+}
+
+.srv-team-section .srv-eyebrow {
+  display: block;
+  margin-bottom: 20px;
+  color: #ff5b3f;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.srv-team-section .srv-team-heading h2 {
+  max-width: 1050px;
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(38px, 3.1vw, 52px);
+  font-weight: 750;
+  line-height: 1.16;
+  letter-spacing: -1.7px;
+}
+
+.srv-team-section .srv-team-heading h2 span {
+  color: #ff5b3f;
+}
+
+/* MARQUEE VIEWPORT */
+
+.srv-team-marquee {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* MOVING TRACK */
+
+.srv-team-track {
+  display: flex;
+  width: max-content;
+  animation: srvTeamScroll 55s linear infinite;
+  will-change: transform;
+}
+
+.srv-team-marquee:hover .srv-team-track {
+  animation-play-state: paused;
+}
+
+/* IMAGE GROUP */
+
+.srv-team-group {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 27px;
+  padding-right: 27px;
+}
+
+/* IMAGE CARD */
+
+.srv-team-image {
+  flex: 0 0 290px;
+  width: 290px;
+  height: 350px; /* Earlier 415px */
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 13px;
+  background: #202020;
+}
+
+.srv-team-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.srv-team-image:hover img {
+  transform: scale(1.05);
+}
+
+/* SEAMLESS INFINITE ANIMATION */
+
+@keyframes srvTeamScroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+  .srv-team-section .srv-team-heading {
+    width: 90%;
+    margin-bottom: 50px;
+  }
+
+  .srv-team-section .srv-team-heading h2 {
+    font-size: 42px;
+  }
+
+  .srv-team-image {
+    flex-basis: 260px;
+    width: 260px;
+    height: 320px; /* Reduced height */
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .srv-team-section {
+    padding: 55px 0 35px;
+  }
+
+  .srv-team-section .srv-team-heading {
+    width: calc(100% - 36px);
+    margin-bottom: 35px;
+  }
+
+  .srv-team-section .srv-eyebrow {
+    font-size: 11px;
+    margin-bottom: 15px;
+  }
+
+  .srv-team-section .srv-team-heading h2 {
+    font-size: 32px;
+    line-height: 1.2;
+    letter-spacing: -0.8px;
+  }
+
+  .srv-team-image {
+    flex-basis: 230px;
+    width: 230px;
+    height: 340px;
+  }
+
+  .srv-team-group {
+    gap: 15px;
+    padding-right: 15px;
+  }
+
+  .srv-team-track {
+    animation-duration: 45s;
+  }
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .srv-team-track {
+    animation: none;
   }
 }

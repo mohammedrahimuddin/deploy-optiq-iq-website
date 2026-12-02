@@ -6871,3 +6871,937 @@
   }
 }
 
+/* =========================================
+   DEPLOY OPTIQ IQ - RED CIRCUIT HERO
+========================================= */
+
+.home-page .home-hero.home-hero-circuit {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 760px;
+  padding: 75px 0 35px;
+  color: #fff;
+
+  background:
+    radial-gradient(
+      circle at 75% 48%,
+      #45191b 0%,
+      transparent 40%
+    ),
+    linear-gradient(
+      115deg,
+      #170e0f 0%,
+      #211112 55%,
+      #170e0f 100%
+    ) !important;
+}
+
+/* Remove old geometric background */
+.home-page .home-hero-circuit::before {
+  display: none !important;
+}
+
+.home-page .home-hero-circuit::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 450px;
+  height: 450px;
+  top: 15%;
+  right: 10%;
+  border-radius: 50%;
+  background: #ff252510;
+  filter: blur(100px);
+  pointer-events: none;
+}
+
+/* Hero layout */
+.home-page .home-hero-circuit .hero-layout {
+  width: min(1440px, calc(100% - 90px));
+  min-height: 570px;
+  display: grid;
+  grid-template-columns: .90fr 1.10fr;
+  align-items: center;
+  gap: 25px;
+  margin: 0 auto;
+}
+
+/* Left content */
+.home-page .home-hero-circuit .hero-content {
+  position: relative;
+  z-index: 3;
+}
+
+.home-page .home-hero-circuit .hero-top-label {
+  color: #ff7777;
+  font-size: 10px;
+  letter-spacing: 1.7px;
+}
+
+.home-page .home-hero-circuit .hero-live-dot {
+  background: #ff4141;
+  box-shadow: 0 0 15px #ff4141;
+}
+
+.home-page .home-hero-circuit .hero-content h1 {
+  color: #fff;
+  font-size: clamp(42px, 4.4vw, 65px);
+  line-height: 1.12;
+  letter-spacing: -2.5px;
+}
+
+.home-page .home-hero-circuit .hero-content h1 span {
+  color: #ff4848;
+}
+
+.home-page .home-hero-circuit .hero-description {
+  color: #d8c5c5;
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.home-page .home-hero-circuit .hero-support {
+  color: #bca9aa;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.home-page .home-hero-circuit .hero-note {
+  color: #d9caca;
+}
+
+.home-page .home-hero-circuit .hero-note svg {
+  color: #ff5555;
+}
+
+/* Buttons */
+.home-page .home-hero-circuit .home-btn-primary {
+  background: #f04444;
+  border-color: #f04444;
+  color: #fff;
+  box-shadow: 0 8px 25px #f0444430;
+}
+
+.home-page .home-hero-circuit .home-btn-primary:hover {
+  background: #d92e36;
+  border-color: #d92e36;
+}
+
+.home-page .home-hero-circuit .home-btn-outline {
+  background: transparent;
+  border-color: #805052;
+  color: #fff;
+}
+
+.home-page .home-hero-circuit .home-btn-outline:hover {
+  background: #ff414115;
+  border-color: #ff5555;
+}
+
+/* Circuit visual area */
+.home-page .home-hero-circuit .circuit-visual {
+  position: relative;
+  display: grid;
+  width: 100%;
+  min-width: 0;
+  min-height: 560px;
+  place-items: center;
+  overflow: hidden;
+  background: transparent;
+  isolation: isolate;
+}
+
+/* Red glow */
+.home-page .home-hero-circuit .circuit-glow {
+  position: absolute;
+  width: 330px;
+  height: 330px;
+  border-radius: 50%;
+  background: #ff292925;
+  filter: blur(85px);
+  animation: circuitGlowMove 5s ease-in-out infinite alternate;
+}
+
+.home-page .home-hero-circuit .circuit-svg {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  max-width: 790px;
+  height: auto;
+  overflow: visible;
+}
+
+/* Animated circuit lines */
+.home-page .home-hero-circuit .circuit-lines {
+  stroke-dasharray: 900;
+  stroke-dashoffset: 900;
+  animation: circuitDraw 4s ease forwards;
+}
+
+.home-page .home-hero-circuit .circuit-halos {
+  animation: circuitHalo 4s ease-in-out infinite alternate;
+}
+
+/* Floating labels */
+.home-page .home-hero-circuit .circuit-label {
+  position: absolute;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px 16px;
+  border: 1px solid #ffffff18;
+  border-radius: 8px;
+  background: #261718;
+  color: #f6dddd;
+  font-size: 10px;
+  font-weight: 700;
+  box-shadow: 0 10px 30px #0005;
+  animation: circuitLabelFloat 4s ease-in-out infinite;
+}
+
+.home-page .home-hero-circuit .circuit-label span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ff4545;
+  box-shadow: 0 0 12px #ff4545;
+}
+
+.home-page .home-hero-circuit .circuit-label-top {
+  top: 9%;
+  right: 2%;
+}
+
+.home-page .home-hero-circuit .circuit-label-left {
+  bottom: 18%;
+  left: 0;
+  animation-delay: 1s;
+}
+
+.home-page .home-hero-circuit .circuit-label-bottom {
+  right: 5%;
+  bottom: 5%;
+  animation-delay: 2s;
+}
+
+/* Bottom text */
+.home-page .home-hero-circuit .hero-bottom {
+  position: relative;
+  z-index: 2;
+  width: min(1440px, calc(100% - 90px));
+  margin: 20px auto 0;
+  color: #bba5a5;
+}
+
+.home-page .home-hero-circuit .hero-line {
+  background: #ff4141;
+}
+
+/* Animations */
+@keyframes circuitDraw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes circuitGlowMove {
+  from {
+    transform: scale(.85);
+    opacity: .5;
+  }
+
+  to {
+    transform: scale(1.2);
+    opacity: 1;
+  }
+}
+
+@keyframes circuitHalo {
+  from {
+    opacity: .45;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes circuitLabelFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .home-page .home-hero.home-hero-circuit {
+    padding: 65px 0 30px;
+  }
+
+  .home-page .home-hero-circuit .hero-layout {
+    width: min(700px, calc(100% - 48px));
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .home-page .home-hero-circuit .hero-content {
+    max-width: 700px;
+  }
+
+  .home-page .home-hero-circuit .circuit-visual {
+    min-height: 440px;
+  }
+
+  .home-page .home-hero-circuit .circuit-svg {
+    max-width: 650px;
+  }
+
+  .home-page .home-hero-circuit .hero-bottom {
+    width: calc(100% - 48px);
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .home-page .home-hero.home-hero-circuit {
+    min-height: auto;
+    padding: 55px 0 25px;
+  }
+
+  .home-page .home-hero-circuit .hero-layout {
+    width: calc(100% - 40px);
+    gap: 5px;
+  }
+
+  .home-page .home-hero-circuit .hero-content h1 {
+    font-size: clamp(36px, 9vw, 44px);
+    letter-spacing: -1.5px;
+  }
+
+  .home-page .home-hero-circuit .hero-description {
+    font-size: 14px;
+  }
+
+  .home-page .home-hero-circuit .hero-support {
+    font-size: 12px;
+  }
+
+  .home-page .home-hero-circuit .hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .home-page .home-hero-circuit .home-btn {
+    width: 100%;
+  }
+
+  .home-page .home-hero-circuit .circuit-visual {
+    min-height: 300px;
+  }
+
+  .home-page .home-hero-circuit .circuit-svg {
+    width: 115%;
+    max-width: none;
+  }
+
+  .home-page .home-hero-circuit .circuit-label {
+    padding: 9px 10px;
+    font-size: 8px;
+  }
+
+  .home-page .home-hero-circuit .circuit-label-top {
+    top: 2%;
+    right: 0;
+  }
+
+  .home-page .home-hero-circuit .circuit-label-left {
+    bottom: 10%;
+    left: 0;
+  }
+
+  .home-page .home-hero-circuit .circuit-label-bottom {
+    right: 0;
+    bottom: 0;
+  }
+
+  .home-page .home-hero-circuit .hero-bottom {
+    width: calc(100% - 40px);
+    gap: 8px;
+    font-size: 7px;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .home-page .home-hero-circuit *,
+  .home-page .home-hero-circuit *::before {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .home-page .home-hero-circuit .circuit-lines {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* RIGHT SIDE CIRCUIT POSITIONING */
+
+@media (min-width: 901px) {
+  .home-page .home-hero-circuit .hero-layout {
+    grid-template-columns: 0.9fr 1.1fr;
+    overflow: visible;
+  }
+
+  .home-page .home-hero-circuit .circuit-visual {
+    width: 100%;
+    height: 620px;
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    overflow: visible;
+  }
+
+  .home-page .home-hero-circuit .circuit-svg {
+    width: 115%;
+    max-width: none;
+    height: auto;
+    flex-shrink: 0;
+    transform: translateX(18%);
+  }
+
+  .home-page .home-hero-circuit .circuit-glow {
+    left: 45%;
+  }
+}
+
+/* Keep illustration inside screen on mobile */
+@media (max-width: 900px) {
+  .home-page .home-hero-circuit .circuit-visual {
+    justify-content: center;
+  }
+
+  .home-page .home-hero-circuit .circuit-svg {
+    width: 100%;
+    max-width: 700px;
+    transform: none;
+  }
+}
+
+@media (min-width: 901px) {
+  .home-page .home-hero-circuit .circuit-visual {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    overflow: visible;
+  }
+
+  .home-page .home-hero-circuit .circuit-svg {
+    width: 108%;
+    max-width: none;
+    height: auto;
+    flex-shrink: 0;
+    transform: translateX(7%);
+  }
+}
+
+/* =========================================
+   TABLET RESPONSIVE HERO FIX
+========================================= */
+
+@media (min-width: 601px) and (max-width: 1100px) {
+
+  .home-page .home-hero.home-hero-circuit {
+    min-height: auto;
+    padding: 125px 0 35px;
+    overflow: hidden;
+  }
+
+  .home-page .home-hero-circuit .hero-layout {
+    width: calc(100% - 70px);
+    min-height: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .home-page .home-hero-circuit .hero-content {
+    width: 100%;
+    max-width: 850px;
+  }
+
+  .home-page .home-hero-circuit .hero-content h1 {
+    font-size: clamp(42px, 5.5vw, 58px);
+    line-height: 1.15;
+  }
+
+  .home-page .home-hero-circuit .circuit-visual {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 800 / 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: visible;
+  }
+
+  .home-page .home-hero-circuit .circuit-svg {
+    width: 90%;
+    max-width: 700px;
+    height: auto;
+    transform: none;
+  }
+
+  .home-page .home-hero-circuit .hero-bottom {
+    width: calc(100% - 70px);
+    margin: 25px auto 0;
+  }
+}
+
+
+
+/* =========================================================
+   FINAL RESPONSIVE NORMALIZATION
+   Keeps the existing visual design, colours and components.
+   This block only prevents overflow and scales typography/
+   spacing for laptop, tablet and mobile screens.
+   Keep this block at the VERY END of Home.css.
+========================================================= */
+
+/* Shared safety rules */
+.home-page,
+.home-page * {
+  box-sizing: border-box;
+}
+
+.home-page {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.home-page img,
+.home-page video,
+.home-page svg {
+  max-width: 100%;
+}
+
+.home-page h1,
+.home-page h2,
+.home-page h3,
+.home-page h4,
+.home-page p,
+.home-page a,
+.home-page button,
+.home-page span {
+  overflow-wrap: break-word;
+}
+
+.home-page section,
+.home-page .home-container,
+.home-page .home-v2-container {
+  min-width: 0;
+}
+
+.home-page .home-container,
+.home-page .home-v2-container {
+  width: min(1240px, calc(100% - 64px));
+  margin-inline: auto;
+}
+
+/* Laptop / compact desktop */
+@media (min-width: 901px) and (max-width: 1280px) {
+  .home-page h1,
+  .home-page .hero-content h1 {
+    font-size: clamp(42px, 4.6vw, 60px);
+    line-height: 1.12;
+    letter-spacing: clamp(-2.5px, -0.18vw, -1.2px);
+  }
+
+  .home-page h2 {
+    font-size: clamp(30px, 3.2vw, 42px);
+    line-height: 1.18;
+    letter-spacing: clamp(-1.6px, -0.12vw, -0.7px);
+  }
+
+  .home-page h3 {
+    line-height: 1.35;
+  }
+
+  .home-page p {
+    line-height: 1.75;
+  }
+
+  .home-page .home-hero-circuit .hero-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
+    gap: clamp(22px, 3vw, 38px);
+  }
+
+  .home-page .home-hero-circuit .hero-content,
+  .home-page .home-hero-circuit .circuit-visual {
+    min-width: 0;
+  }
+}
+
+/* Tablet */
+@media (min-width: 601px) and (max-width: 900px) {
+  .home-page .home-container,
+  .home-page .home-v2-container {
+    width: calc(100% - 48px);
+  }
+
+  .home-page h1,
+  .home-page .hero-content h1 {
+    font-size: clamp(38px, 5.6vw, 52px);
+    line-height: 1.13;
+    letter-spacing: -1.7px;
+  }
+
+  .home-page h2,
+  .home-page .home-v2-heading h2,
+  .home-page .home-v2-intro-content h2,
+  .home-page .home-v2-difference-copy h2,
+  .home-page .home-v2-focus-copy h2 {
+    font-size: clamp(29px, 4.2vw, 38px);
+    line-height: 1.2;
+    letter-spacing: -1.2px;
+  }
+
+  .home-page h3 {
+    font-size: clamp(16px, 2.2vw, 20px);
+    line-height: 1.35;
+  }
+
+  .home-page p {
+    font-size: 14px;
+    line-height: 1.75;
+  }
+
+  .home-page .hero-layout,
+  .home-page .home-hero-circuit .hero-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .home-page .hero-content,
+  .home-page .hero-visual,
+  .home-page .circuit-visual {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .home-page .home-hero-circuit .circuit-visual {
+    aspect-ratio: 800 / 500;
+    min-height: 0;
+  }
+
+  .home-page .home-hero-circuit .circuit-svg {
+    width: min(92%, 680px);
+    height: auto;
+    transform: none;
+  }
+
+  .home-page .home-v2-intro-grid,
+  .home-page .home-v2-difference-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+    gap: 32px;
+  }
+
+  .home-page .home-v2-service-grid,
+  .home-page .service-grid,
+  .home-page .process-grid,
+  .home-page .engagement-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .home-page .industry-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .home-page .closing-inner {
+    padding: clamp(28px, 5vw, 46px);
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .home-page .home-container,
+  .home-page .home-v2-container {
+    width: calc(100% - 40px);
+  }
+
+  .home-page h1,
+  .home-page .hero-content h1 {
+    font-size: clamp(32px, 9vw, 42px);
+    line-height: 1.14;
+    letter-spacing: -1.25px;
+  }
+
+  .home-page h2,
+  .home-page .home-v2-heading h2,
+  .home-page .home-v2-intro-content h2,
+  .home-page .home-v2-difference-copy h2,
+  .home-page .home-v2-focus-copy h2 {
+    font-size: clamp(26px, 7.2vw, 32px);
+    line-height: 1.2;
+    letter-spacing: -0.9px;
+  }
+
+  .home-page h3 {
+    font-size: 17px;
+    line-height: 1.35;
+    letter-spacing: -0.25px;
+  }
+
+  .home-page p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .home-page .eyebrow,
+  .home-page .home-v2-eyebrow {
+    font-size: 9px;
+    line-height: 1.6;
+    letter-spacing: 1.35px;
+  }
+
+  .home-page .home-container,
+  .home-page .home-v2-container,
+  .home-page .hero-layout,
+  .home-page .hero-grid,
+  .home-page .home-v2-intro-grid,
+  .home-page .home-v2-difference-grid,
+  .home-page .home-v2-focus-grid {
+    min-width: 0;
+  }
+
+  .home-page .home-v2-intro-grid,
+  .home-page .home-v2-difference-grid,
+  .home-page .home-v2-focus-grid,
+  .home-page .difference,
+  .home-page .tech,
+  .home-page .faq,
+  .home-page .intro {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 26px;
+  }
+
+  .home-page .home-v2-service-grid,
+  .home-page .service-grid,
+  .home-page .process-grid,
+  .home-page .engagement-grid,
+  .home-page .industry-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .home-page .home-hero-circuit .hero-layout {
+    width: calc(100% - 40px);
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .home-page .home-hero-circuit .hero-content h1 {
+    font-size: clamp(31px, 8.8vw, 40px);
+    line-height: 1.16;
+    letter-spacing: -1.1px;
+  }
+
+  .home-page .home-hero-circuit .hero-description {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .home-page .home-hero-circuit .hero-support {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .home-page .home-hero-circuit .circuit-visual {
+    width: 100%;
+    min-height: 0;
+    height: auto;
+    aspect-ratio: 800 / 500;
+    overflow: hidden;
+  }
+
+  .home-page .home-hero-circuit .circuit-svg {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    transform: none;
+  }
+
+  .home-page .home-hero-circuit .circuit-label {
+    display: none;
+  }
+
+  .home-page .home-hero-circuit .hero-bottom {
+    width: calc(100% - 40px);
+    gap: 8px;
+    font-size: 8px;
+    letter-spacing: 0.8px;
+  }
+
+  .home-page .home-hero-circuit .hero-buttons,
+  .home-page .hero-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .home-page .home-hero-circuit .hero-buttons a,
+  .home-page .hero-actions .btn {
+    width: 100%;
+  }
+
+  .home-page .home-v2-intro,
+  .home-page .home-v2-services,
+  .home-page .home-v2-difference {
+    padding-block: 64px;
+  }
+
+  .home-page .home-v2-service-card {
+    min-height: 0;
+    padding: 24px;
+  }
+
+  .home-page .home-v2-service-card h3 {
+    font-size: 19px;
+  }
+
+  .home-page .home-v2-service-card p {
+    font-size: 13px;
+  }
+
+  .home-page .home-ref-discipline-card {
+    min-height: 0;
+    height: auto;
+    padding: 28px 24px;
+  }
+
+  .home-page .home-ref-discipline-card h3 {
+    font-size: clamp(22px, 6vw, 28px);
+    line-height: 1.3;
+  }
+
+  .home-page .home-ref-discipline-card p {
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  .home-page .home-ref-tags span {
+    min-height: 36px;
+    padding: 7px 10px;
+    font-size: 12px;
+    white-space: normal;
+  }
+
+  .home-page .closing-inner {
+    padding: 30px 22px;
+  }
+
+  .home-page .closing-inner h2 {
+    font-size: clamp(27px, 7.5vw, 35px);
+    line-height: 1.2;
+  }
+
+  .home-page .closing-inner p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .home-page .home-v2-centered-action {
+    margin-top: 28px;
+  }
+}
+
+/* Very small phones */
+@media (max-width: 380px) {
+  .home-page .home-container,
+  .home-page .home-v2-container {
+    width: calc(100% - 32px);
+  }
+
+  .home-page h1,
+  .home-page .hero-content h1 {
+    font-size: 31px;
+    letter-spacing: -1px;
+  }
+
+  .home-page h2,
+  .home-page .home-v2-heading h2 {
+    font-size: 25px;
+    letter-spacing: -0.65px;
+  }
+
+  .home-page .home-hero-circuit .hero-layout,
+  .home-page .home-hero-circuit .hero-bottom {
+    width: calc(100% - 32px);
+  }
+
+  .home-page .home-btn,
+  .home-page .btn {
+    min-height: 48px;
+    padding-inline: 14px;
+    font-size: 12px;
+  }
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .home-page *,
+  .home-page *::before,
+  .home-page *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+/* HOME PAGE - TECHNOLOGY MARQUEE HEADING */
+
+.home-ref-tech-marquee .home-ref-marquee-heading h2 {
+  font-size: 42px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -1px;
+}
+
+.home-ref-tech-marquee .home-ref-marquee-heading p {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+/* TABLET */
+@media (max-width: 1000px) {
+  .home-ref-tech-marquee .home-ref-marquee-heading h2 {
+    font-size: 36px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 700px) {
+  .home-ref-tech-marquee .home-ref-marquee-heading h2 {
+    font-size: 30px;
+    line-height: 1.25;
+  }
+
+  .home-ref-tech-marquee .home-ref-marquee-heading p {
+    font-size: 15px;
+  }
+}
+.home-ref-tech-marquee .home-ref-marquee-link {
+  font-size: 18px;
+}
+.home-ref-disciplines .home-ref-small-link {
+  font-size: 18px;
+}

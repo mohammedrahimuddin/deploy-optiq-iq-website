@@ -13,10 +13,13 @@ import {
 import "./Home.css";
 
 
+
 function HeroSection() {
   return (
-    <section className="home-hero">
+    <section className="home-hero home-hero-circuit">
       <div className="home-container hero-layout">
+
+        {/* LEFT CONTENT */}
         <div className="hero-content">
           <div className="hero-top-label">
             <span className="hero-live-dot"></span>
@@ -36,12 +39,7 @@ function HeroSection() {
             and support needed to move projects forward.
           </p>
 
-          <p className="hero-support">
-            From understanding your requirements to identifying the right
-            approach, we focus on practical support that helps your business
-            move ahead with confidence.
-          </p>
-
+          
           <div className="hero-buttons">
             <a href="/contact" className="home-btn home-btn-primary">
               Let's discuss your needs <span>↗</span>
@@ -58,76 +56,105 @@ function HeroSection() {
           </div>
         </div>
 
-        <div className="hero-visual" aria-label="Deploy Optiq IQ technology dashboard">
-          <div className="hero-glow"></div>
-          <div className="hero-orbit orbit-one"></div>
-          <div className="hero-orbit orbit-two"></div>
+        {/* RIGHT CIRCUIT VISUAL */}
+        <div className="hero-visual circuit-visual" aria-label="Animated technology circuit illustration">
 
-          <div className="hero-dashboard">
-            <div className="dashboard-header">
-              <div className="dashboard-dots">
-                <i></i>
-                <i></i>
-                <i></i>
-              </div>
-              <span>DEPLOY OPTIQ IQ</span>
-            </div>
+          <div className="circuit-glow"></div>
 
-            <div className="dashboard-title">
-              <small>OUR BUSINESS FOCUS</small>
-              <h3>People. Technology. Progress.</h3>
-            </div>
+          <svg
+            className="circuit-svg"
+            viewBox="0 0 800 680"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            role="img"
+            aria-hidden="true"
+          >
+            <defs>
+              <filter id="circuitGlow">
+                <feGaussianBlur stdDeviation="5" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
 
-            <div className="dashboard-item">
-              <div className="dashboard-icon">01</div>
-              <div>
-                <strong>IT Staffing</strong>
-                <small>Connecting talent with requirements</small>
-              </div>
-              <span className="dashboard-status">●</span>
-            </div>
+              <filter id="softGlow">
+                <feGaussianBlur stdDeviation="18" />
+              </filter>
+            </defs>
 
-            <div className="dashboard-item">
-              <div className="dashboard-icon">02</div>
-              <div>
-                <strong>IT Solutions</strong>
-                <small>Technology for business needs</small>
-              </div>
-              <span className="dashboard-status">●</span>
-            </div>
+            {/* Background glow nodes */}
+            <g className="circuit-halos">
+              <circle cx="90" cy="220" r="48" fill="#ff3939" opacity=".10" />
+              <circle cx="700" cy="75" r="72" fill="#ff3939" opacity=".08" />
+              <circle cx="660" cy="335" r="40" fill="#ff3939" opacity=".09" />
+              <circle cx="245" cy="550" r="36" fill="#ff3939" opacity=".08" />
+            </g>
 
-            <div className="dashboard-item">
-              <div className="dashboard-icon">03</div>
-              <div>
-                <strong>Business Support</strong>
-                <small>Helping projects move forward</small>
-              </div>
-              <span className="dashboard-status">●</span>
-            </div>
+            {/* Circuit lines */}
+            <g
+              className="circuit-lines"
+              stroke="#ff4141"
+              strokeWidth="4"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              filter="url(#circuitGlow)"
+            >
+              <path d="M90 220 H330" />
+              <path d="M330 220 H490" />
+              <path d="M490 220 H800" />
 
-            <div className="dashboard-bottom">
-              <span>CONNECT</span>
-              <i></i>
-              <span>COLLABORATE</span>
-              <i></i>
-              <span>GROW</span>
-            </div>
-          </div>
+              <path d="M490 220 C570 220 600 170 600 110 V75 H800" />
 
-          <div className="hero-float-card float-card-top">
-            <span>✳</span>
-            Skilled talent
-          </div>
+              <path d="M330 220 V105 C330 65 300 55 270 55" />
 
-          <div className="hero-float-card float-card-left">
-            <span>⌘</span>
-            Smart IT solutions
-          </div>
+              <path d="M330 220 V275" strokeDasharray="5 10" />
 
-          <div className="hero-float-card float-card-bottom">
-            <span>↗</span>
-            Built for growth
-          </div>
+              <path d="M330 275 A55 55 0 1 1 275 330" />
+              <path d="M275 330 L275 305 L258 320" />
+
+              <path d="M385 320 H800" />
+
+              <path d="M330 385 V455" strokeDasharray="5 10" />
+              <path d="M90 385 H500" />
+              <path d="M500 385 H550" />
+
+              <path d="M550 385 C590 385 590 410 590 430 C590 470 645 470 645 430 C645 405 660 385 690 385 H800" />
+
+              <path d="M500 385 L390 500 H245 V550 H420" />
+
+              <path d="M420 500 V550" strokeDasharray="5 10" />
+
+              <path d="M420 550 C420 615 370 650 300 650" />
+
+              <path d="M690 385 V480 C690 520 720 520 720 560 V600" />
+            </g>
+
+            {/* Arrow heads */}
+            <g fill="#ff4141" filter="url(#circuitGlow)">
+              <path d="M270 55 L292 42 V68 Z" />
+              <path d="M90 220 L112 207 V233 Z" />
+              <path d="M90 385 L112 372 V398 Z" />
+              <path d="M258 320 L245 298 L232 320 Z" />
+              <path d="M720 600 L708 580 H732 Z" />
+            </g>
+
+            {/* Junction circles */}
+            <g filter="url(#circuitGlow)">
+              <circle cx="90" cy="220" r="11" fill="#fff" stroke="#ff4141" strokeWidth="5" />
+              <circle cx="600" cy="75" r="10" fill="#fff" stroke="#ff4141" strokeWidth="5" />
+              <circle cx="660" cy="335" r="10" fill="#fff" stroke="#ff4141" strokeWidth="5" />
+              <circle cx="420" cy="550" r="10" fill="#fff" stroke="#ff4141" strokeWidth="5" />
+
+              <rect x="480" y="210" width="20" height="20" fill="#fff" stroke="#ff4141" strokeWidth="4" transform="rotate(45 490 220)" />
+              <rect x="235" y="310" width="20" height="20" fill="#fff" stroke="#ff4141" strokeWidth="4" transform="rotate(45 245 320)" />
+              <rect x="235" y="540" width="20" height="20" rx="3" fill="#ff4141" />
+              <rect x="710" y="590" width="20" height="20" rx="3" fill="#ff4141" />
+            </g>
+          </svg>
+
+          
+
         </div>
       </div>
 
@@ -139,6 +166,7 @@ function HeroSection() {
     </section>
   );
 }
+
 
 const disciplines = [
   {
